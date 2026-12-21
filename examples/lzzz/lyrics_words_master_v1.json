@@ -1,0 +1,2912 @@
+[
+ {
+  "word": "我",
+  "start_ms": 7220,
+  "end_ms": 7780
+ },
+ {
+  "word": "把",
+  "start_ms": 7780,
+  "end_ms": 8340
+ },
+ {
+  "word": "公",
+  "start_ms": 8340,
+  "end_ms": 8680
+ },
+ {
+  "word": "牌",
+  "start_ms": 8680,
+  "end_ms": 8820
+ },
+ {
+  "word": "翻",
+  "start_ms": 8820,
+  "end_ms": 9080
+ },
+ {
+  "word": "過來",
+  "start_ms": 9080,
+  "end_ms": 9640
+ },
+ {
+  "word": "寫",
+  "start_ms": 10020,
+  "end_ms": 10020
+ },
+ {
+  "word": "上",
+  "start_ms": 10020,
+  "end_ms": 10260
+ },
+ {
+  "word": "零",
+  "start_ms": 10260,
+  "end_ms": 10560
+ },
+ {
+  "word": "食",
+  "start_ms": 10560,
+  "end_ms": 10700
+ },
+ {
+  "word": "主",
+  "start_ms": 10700,
+  "end_ms": 11020
+ },
+ {
+  "word": "將",
+  "start_ms": 11020,
+  "end_ms": 11540
+ },
+ {
+  "word": "屏",
+  "start_ms": 11540,
+  "end_ms": 11960
+ },
+ {
+  "word": "幕",
+  "start_ms": 11960,
+  "end_ms": 12060
+ },
+ {
+  "word": "那",
+  "start_ms": 12060,
+  "end_ms": 12380
+ },
+ {
+  "word": "邊",
+  "start_ms": 12380,
+  "end_ms": 12540
+ },
+ {
+  "word": "風",
+  "start_ms": 12540,
+  "end_ms": 12860
+ },
+ {
+  "word": "很",
+  "start_ms": 12860,
+  "end_ms": 13140
+ },
+ {
+  "word": "大",
+  "start_ms": 13140,
+  "end_ms": 13460
+ },
+ {
+  "word": "發",
+  "start_ms": 13740,
+  "end_ms": 13820
+ },
+ {
+  "word": "布",
+  "start_ms": 13820,
+  "end_ms": 14020
+ },
+ {
+  "word": "會",
+  "start_ms": 14020,
+  "end_ms": 14240
+ },
+ {
+  "word": "還",
+  "start_ms": 14240,
+  "end_ms": 14480
+ },
+ {
+  "word": "沒",
+  "start_ms": 14480,
+  "end_ms": 14700
+ },
+ {
+  "word": "開",
+  "start_ms": 14700,
+  "end_ms": 14980
+ },
+ {
+  "word": "場",
+  "start_ms": 14980,
+  "end_ms": 15180
+ },
+ {
+  "word": "兩",
+  "start_ms": 15180,
+  "end_ms": 15540
+ },
+ {
+  "word": "岸",
+  "start_ms": 15540,
+  "end_ms": 15700
+ },
+ {
+  "word": "的",
+  "start_ms": 15700,
+  "end_ms": 15880
+ },
+ {
+  "word": "模",
+  "start_ms": 15880,
+  "end_ms": 16160
+ },
+ {
+  "word": "型",
+  "start_ms": 16160,
+  "end_ms": 16380
+ },
+ {
+  "word": "隔",
+  "start_ms": 16380,
+  "end_ms": 16680
+ },
+ {
+  "word": "海",
+  "start_ms": 16680,
+  "end_ms": 16820
+ },
+ {
+  "word": "對",
+  "start_ms": 16820,
+  "end_ms": 17080
+ },
+ {
+  "word": "望",
+  "start_ms": 17080,
+  "end_ms": 17260
+ },
+ {
+  "word": "參",
+  "start_ms": 17280,
+  "end_ms": 17600
+ },
+ {
+  "word": "數",
+  "start_ms": 17600,
+  "end_ms": 17700
+ },
+ {
+  "word": "像",
+  "start_ms": 17700,
+  "end_ms": 17980
+ },
+ {
+  "word": "戰",
+  "start_ms": 17980,
+  "end_ms": 18280
+ },
+ {
+  "word": "報",
+  "start_ms": 18280,
+  "end_ms": 18420
+ },
+ {
+  "word": "一樣",
+  "start_ms": 18420,
+  "end_ms": 19020
+ },
+ {
+  "word": "我",
+  "start_ms": 19020,
+  "end_ms": 19380
+ },
+ {
+  "word": "先",
+  "start_ms": 19380,
+  "end_ms": 19580
+ },
+ {
+  "word": "泡",
+  "start_ms": 19580,
+  "end_ms": 19860
+ },
+ {
+  "word": "好",
+  "start_ms": 19860,
+  "end_ms": 20140
+ },
+ {
+  "word": "一",
+  "start_ms": 20140,
+  "end_ms": 20420
+ },
+ {
+  "word": "杯",
+  "start_ms": 20420,
+  "end_ms": 20580
+ },
+ {
+  "word": "茶",
+  "start_ms": 20580,
+  "end_ms": 20980
+ },
+ {
+  "word": "等",
+  "start_ms": 21380,
+  "end_ms": 21480
+ },
+ {
+  "word": "大",
+  "start_ms": 21480,
+  "end_ms": 21800
+ },
+ {
+  "word": "飛",
+  "start_ms": 21800,
+  "end_ms": 22020
+ },
+ {
+  "word": "魚",
+  "start_ms": 22020,
+  "end_ms": 22180
+ },
+ {
+  "word": "登",
+  "start_ms": 22180,
+  "end_ms": 22520
+ },
+ {
+  "word": "場",
+  "start_ms": 22520,
+  "end_ms": 23100
+ },
+ {
+  "word": "有人",
+  "start_ms": 23100,
+  "end_ms": 23740
+ },
+ {
+  "word": "說",
+  "start_ms": 23740,
+  "end_ms": 24040
+ },
+ {
+  "word": "路",
+  "start_ms": 24040,
+  "end_ms": 24380
+ },
+ {
+  "word": "窄",
+  "start_ms": 24380,
+  "end_ms": 24660
+ },
+ {
+  "word": "有",
+  "start_ms": 24660,
+  "end_ms": 25020
+ },
+ {
+  "word": "人",
+  "start_ms": 25020,
+  "end_ms": 25260
+ },
+ {
+  "word": "說",
+  "start_ms": 25260,
+  "end_ms": 25460
+ },
+ {
+  "word": "門",
+  "start_ms": 25460,
+  "end_ms": 25660
+ },
+ {
+  "word": "關",
+  "start_ms": 25660,
+  "end_ms": 26020
+ },
+ {
+  "word": "上",
+  "start_ms": 26020,
+  "end_ms": 26300
+ },
+ {
+  "word": "咱",
+  "start_ms": 26300,
+  "end_ms": 26640
+ },
+ {
+  "word": "就",
+  "start_ms": 26640,
+  "end_ms": 26940
+ },
+ {
+  "word": "把",
+  "start_ms": 26940,
+  "end_ms": 27120
+ },
+ {
+  "word": "難",
+  "start_ms": 27120,
+  "end_ms": 27400
+ },
+ {
+  "word": "題",
+  "start_ms": 27400,
+  "end_ms": 27600
+ },
+ {
+  "word": "拆",
+  "start_ms": 27600,
+  "end_ms": 27880
+ },
+ {
+  "word": "小",
+  "start_ms": 27880,
+  "end_ms": 28020
+ },
+ {
+  "word": "接",
+  "start_ms": 28260,
+  "end_ms": 28320
+ },
+ {
+  "word": "著",
+  "start_ms": 28320,
+  "end_ms": 28540
+ },
+ {
+  "word": "把",
+  "start_ms": 28540,
+  "end_ms": 28840
+ },
+ {
+  "word": "代",
+  "start_ms": 28840,
+  "end_ms": 29240
+ },
+ {
+  "word": "碼",
+  "start_ms": 29240,
+  "end_ms": 29420
+ },
+ {
+  "word": "點",
+  "start_ms": 29420,
+  "end_ms": 29760
+ },
+ {
+  "word": "亮",
+  "start_ms": 29760,
+  "end_ms": 30540
+ },
+ {
+  "word": "兩",
+  "start_ms": 30540,
+  "end_ms": 31140
+ },
+ {
+  "word": "書",
+  "start_ms": 31140,
+  "end_ms": 31300
+ },
+ {
+  "word": "還",
+  "start_ms": 31300,
+  "end_ms": 31620
+ },
+ {
+  "word": "沒",
+  "start_ms": 31620,
+  "end_ms": 31820
+ },
+ {
+  "word": "更",
+  "start_ms": 31820,
+  "end_ms": 32100
+ },
+ {
+  "word": "新",
+  "start_ms": 32100,
+  "end_ms": 32540
+ },
+ {
+  "word": "群",
+  "start_ms": 32560,
+  "end_ms": 32840
+ },
+ {
+  "word": "裡",
+  "start_ms": 32840,
+  "end_ms": 33160
+ },
+ {
+  "word": "先",
+  "start_ms": 33160,
+  "end_ms": 33460
+ },
+ {
+  "word": "別",
+  "start_ms": 33460,
+  "end_ms": 33620
+ },
+ {
+  "word": "慌",
+  "start_ms": 33620,
+  "end_ms": 33920
+ },
+ {
+  "word": "半",
+  "start_ms": 33920,
+  "end_ms": 34120
+ },
+ {
+  "word": "奔",
+  "start_ms": 34120,
+  "end_ms": 34340
+ },
+ {
+  "word": "好",
+  "start_ms": 34340,
+  "end_ms": 34580
+ },
+ {
+  "word": "一",
+  "start_ms": 34580,
+  "end_ms": 34960
+ },
+ {
+  "word": "條",
+  "start_ms": 34960,
+  "end_ms": 35080
+ },
+ {
+  "word": "評",
+  "start_ms": 35080,
+  "end_ms": 35380
+ },
+ {
+  "word": "論",
+  "start_ms": 35380,
+  "end_ms": 35540
+ },
+ {
+  "word": "區",
+  "start_ms": 35540,
+  "end_ms": 35960
+ },
+ {
+  "word": "立",
+  "start_ms": 35960,
+  "end_ms": 36320
+ },
+ {
+  "word": "刻",
+  "start_ms": 36320,
+  "end_ms": 36500
+ },
+ {
+  "word": "改",
+  "start_ms": 36500,
+  "end_ms": 36840
+ },
+ {
+  "word": "口",
+  "start_ms": 36840,
+  "end_ms": 37240
+ },
+ {
+  "word": "喊",
+  "start_ms": 37240,
+  "end_ms": 38240
+ },
+ {
+  "word": "兩",
+  "start_ms": 38240,
+  "end_ms": 38840
+ },
+ {
+  "word": "聲",
+  "start_ms": 38840,
+  "end_ms": 39200
+ },
+ {
+  "word": "兩",
+  "start_ms": 39200,
+  "end_ms": 39620
+ },
+ {
+  "word": "聲",
+  "start_ms": 39620,
+  "end_ms": 40220
+ },
+ {
+  "word": "兩",
+  "start_ms": 40220,
+  "end_ms": 40480
+ },
+ {
+  "word": "組",
+  "start_ms": 40480,
+  "end_ms": 40720
+ },
+ {
+  "word": "登",
+  "start_ms": 40720,
+  "end_ms": 41040
+ },
+ {
+  "word": "場",
+  "start_ms": 41040,
+  "end_ms": 41380
+ },
+ {
+  "word": "大",
+  "start_ms": 41380,
+  "end_ms": 41940
+ },
+ {
+  "word": "飛",
+  "start_ms": 41940,
+  "end_ms": 42280
+ },
+ {
+  "word": "魚",
+  "start_ms": 42280,
+  "end_ms": 42580
+ },
+ {
+  "word": "把",
+  "start_ms": 42580,
+  "end_ms": 42800
+ },
+ {
+  "word": "性",
+  "start_ms": 42800,
+  "end_ms": 43340
+ },
+ {
+  "word": "價",
+  "start_ms": 43340,
+  "end_ms": 43720
+ },
+ {
+  "word": "比",
+  "start_ms": 43720,
+  "end_ms": 43920
+ },
+ {
+  "word": "寫",
+  "start_ms": 43920,
+  "end_ms": 44220
+ },
+ {
+  "word": "在",
+  "start_ms": 44220,
+  "end_ms": 44480
+ },
+ {
+  "word": "臉",
+  "start_ms": 44480,
+  "end_ms": 44820
+ },
+ {
+  "word": "上",
+  "start_ms": 44820,
+  "end_ms": 45720
+ },
+ {
+  "word": "一",
+  "start_ms": 45720,
+  "end_ms": 46440
+ },
+ {
+  "word": "二",
+  "start_ms": 46440,
+  "end_ms": 46860
+ },
+ {
+  "word": "一",
+  "start_ms": 46860,
+  "end_ms": 47320
+ },
+ {
+  "word": "四",
+  "start_ms": 47320,
+  "end_ms": 47680
+ },
+ {
+  "word": "今天",
+  "start_ms": 48000,
+  "end_ms": 48140
+ },
+ {
+  "word": "最",
+  "start_ms": 48140,
+  "end_ms": 48460
+ },
+ {
+  "word": "能",
+  "start_ms": 48460,
+  "end_ms": 48760
+ },
+ {
+  "word": "打",
+  "start_ms": 48760,
+  "end_ms": 49220
+ },
+ {
+  "word": "讓",
+  "start_ms": 49220,
+  "end_ms": 49580
+ },
+ {
+  "word": "AI",
+  "start_ms": 49580,
+  "end_ms": 50060
+ },
+ {
+  "word": "的",
+  "start_ms": 50060,
+  "end_ms": 50360
+ },
+ {
+  "word": "門",
+  "start_ms": 50360,
+  "end_ms": 50580
+ },
+ {
+  "word": "票",
+  "start_ms": 50580,
+  "end_ms": 50720
+ },
+ {
+  "word": "別",
+  "start_ms": 50720,
+  "end_ms": 51000
+ },
+ {
+  "word": "貴",
+  "start_ms": 51000,
+  "end_ms": 51260
+ },
+ {
+  "word": "得",
+  "start_ms": 51260,
+  "end_ms": 51540
+ },
+ {
+  "word": "像",
+  "start_ms": 51540,
+  "end_ms": 51700
+ },
+ {
+  "word": "漲",
+  "start_ms": 51700,
+  "end_ms": 51960
+ },
+ {
+  "word": "機",
+  "start_ms": 51960,
+  "end_ms": 52240
+ },
+ {
+  "word": "票",
+  "start_ms": 52240,
+  "end_ms": 52580
+ },
+ {
+  "word": "啊",
+  "start_ms": 52580,
+  "end_ms": 53520
+ },
+ {
+  "word": "自",
+  "start_ms": 53520,
+  "end_ms": 53680
+ },
+ {
+  "word": "作",
+  "start_ms": 53680,
+  "end_ms": 54040
+ },
+ {
+  "word": "真",
+  "start_ms": 54040,
+  "end_ms": 54580
+ },
+ {
+  "word": "笑",
+  "start_ms": 54840,
+  "end_ms": 55040
+ },
+ {
+  "word": "著",
+  "start_ms": 55040,
+  "end_ms": 55280
+ },
+ {
+  "word": "把",
+  "start_ms": 55280,
+  "end_ms": 55520
+ },
+ {
+  "word": "局",
+  "start_ms": 55520,
+  "end_ms": 55920
+ },
+ {
+  "word": "抗",
+  "start_ms": 55920,
+  "end_ms": 56340
+ },
+ {
+  "word": "讓",
+  "start_ms": 56340,
+  "end_ms": 56600
+ },
+ {
+  "word": "更",
+  "start_ms": 56600,
+  "end_ms": 56920
+ },
+ {
+  "word": "多",
+  "start_ms": 56920,
+  "end_ms": 57160
+ },
+ {
+  "word": "普",
+  "start_ms": 57160,
+  "end_ms": 57480
+ },
+ {
+  "word": "通",
+  "start_ms": 57480,
+  "end_ms": 57560
+ },
+ {
+  "word": "人",
+  "start_ms": 57560,
+  "end_ms": 58000
+ },
+ {
+  "word": "也",
+  "start_ms": 58000,
+  "end_ms": 58340
+ },
+ {
+  "word": "能",
+  "start_ms": 58340,
+  "end_ms": 58580
+ },
+ {
+  "word": "用",
+  "start_ms": 58580,
+  "end_ms": 58760
+ },
+ {
+  "word": "上",
+  "start_ms": 58760,
+  "end_ms": 58980
+ },
+ {
+  "word": "好",
+  "start_ms": 58980,
+  "end_ms": 59240
+ },
+ {
+  "word": "幫",
+  "start_ms": 59240,
+  "end_ms": 59400
+ },
+ {
+  "word": "手",
+  "start_ms": 59400,
+  "end_ms": 59700
+ },
+ {
+  "word": "一",
+  "start_ms": 59700,
+  "end_ms": 60060
+ },
+ {
+  "word": "場",
+  "start_ms": 60060,
+  "end_ms": 60720
+ },
+ {
+  "word": "不",
+  "start_ms": 60720,
+  "end_ms": 61160
+ },
+ {
+  "word": "靠",
+  "start_ms": 61160,
+  "end_ms": 61280
+ },
+ {
+  "word": "三",
+  "start_ms": 61280,
+  "end_ms": 61600
+ },
+ {
+  "word": "門",
+  "start_ms": 61600,
+  "end_ms": 61780
+ },
+ {
+  "word": "鶯",
+  "start_ms": 61780,
+  "end_ms": 62240
+ },
+ {
+  "word": "只",
+  "start_ms": 62360,
+  "end_ms": 62520
+ },
+ {
+  "word": "靠",
+  "start_ms": 62520,
+  "end_ms": 62740
+ },
+ {
+  "word": "本",
+  "start_ms": 62740,
+  "end_ms": 63120
+ },
+ {
+  "word": "事",
+  "start_ms": 63120,
+  "end_ms": 63500
+ },
+ {
+  "word": "講",
+  "start_ms": 63500,
+  "end_ms": 63920
+ },
+ {
+  "word": "這",
+  "start_ms": 63920,
+  "end_ms": 64420
+ },
+ {
+  "word": "條",
+  "start_ms": 64420,
+  "end_ms": 64620
+ },
+ {
+  "word": "魚",
+  "start_ms": 64620,
+  "end_ms": 65180
+ },
+ {
+  "word": "有",
+  "start_ms": 65180,
+  "end_ms": 65380
+ },
+ {
+  "word": "得",
+  "start_ms": 65380,
+  "end_ms": 65720
+ },
+ {
+  "word": "問",
+  "start_ms": 65720,
+  "end_ms": 66700
+ },
+ {
+  "word": "浪",
+  "start_ms": 67100,
+  "end_ms": 67180
+ },
+ {
+  "word": "再",
+  "start_ms": 67180,
+  "end_ms": 67460
+ },
+ {
+  "word": "大",
+  "start_ms": 67460,
+  "end_ms": 67720
+ },
+ {
+  "word": "也",
+  "start_ms": 67720,
+  "end_ms": 67900
+ },
+ {
+  "word": "不",
+  "start_ms": 67900,
+  "end_ms": 68260
+ },
+ {
+  "word": "慌",
+  "start_ms": 68260,
+  "end_ms": 68540
+ },
+ {
+  "word": "封",
+  "start_ms": 71140,
+  "end_ms": 71680
+ },
+ {
+  "word": "鎖",
+  "start_ms": 71680,
+  "end_ms": 71840
+ },
+ {
+  "word": "箱",
+  "start_ms": 71840,
+  "end_ms": 72060
+ },
+ {
+  "word": "繞",
+  "start_ms": 72060,
+  "end_ms": 72520
+ },
+ {
+  "word": "口",
+  "start_ms": 72520,
+  "end_ms": 72860
+ },
+ {
+  "word": "令",
+  "start_ms": 72860,
+  "end_ms": 73200
+ },
+ {
+  "word": "繞",
+  "start_ms": 73460,
+  "end_ms": 73700
+ },
+ {
+  "word": "來",
+  "start_ms": 73700,
+  "end_ms": 73980
+ },
+ {
+  "word": "繞",
+  "start_ms": 73980,
+  "end_ms": 74200
+ },
+ {
+  "word": "去",
+  "start_ms": 74200,
+  "end_ms": 74380
+ },
+ {
+  "word": "繞",
+  "start_ms": 74380,
+  "end_ms": 74660
+ },
+ {
+  "word": "成",
+  "start_ms": 74660,
+  "end_ms": 74960
+ },
+ {
+  "word": "牆",
+  "start_ms": 74960,
+  "end_ms": 75360
+ },
+ {
+  "word": "他",
+  "start_ms": 75360,
+  "end_ms": 75660
+ },
+ {
+  "word": "把",
+  "start_ms": 75660,
+  "end_ms": 75820
+ },
+ {
+  "word": "算",
+  "start_ms": 75820,
+  "end_ms": 76100
+ },
+ {
+  "word": "盤",
+  "start_ms": 76100,
+  "end_ms": 76300
+ },
+ {
+  "word": "打",
+  "start_ms": 76300,
+  "end_ms": 76540
+ },
+ {
+  "word": "得",
+  "start_ms": 76540,
+  "end_ms": 76820
+ },
+ {
+  "word": "像",
+  "start_ms": 76820,
+  "end_ms": 77200
+ },
+ {
+  "word": "開",
+  "start_ms": 77460,
+  "end_ms": 77540
+ },
+ {
+  "word": "源",
+  "start_ms": 77540,
+  "end_ms": 77740
+ },
+ {
+  "word": "代",
+  "start_ms": 77740,
+  "end_ms": 78040
+ },
+ {
+  "word": "碼",
+  "start_ms": 78040,
+  "end_ms": 78240
+ },
+ {
+  "word": "的",
+  "start_ms": 78240,
+  "end_ms": 78440
+ },
+ {
+  "word": "過",
+  "start_ms": 78440,
+  "end_ms": 78660
+ },
+ {
+  "word": "場",
+  "start_ms": 78660,
+  "end_ms": 79100
+ },
+ {
+  "word": "不是",
+  "start_ms": 79100,
+  "end_ms": 79560
+ },
+ {
+  "word": "誰",
+  "start_ms": 79560,
+  "end_ms": 79880
+ },
+ {
+  "word": "家",
+  "start_ms": 79880,
+  "end_ms": 80100
+ },
+ {
+  "word": "獨",
+  "start_ms": 80100,
+  "end_ms": 80360
+ },
+ {
+  "word": "占",
+  "start_ms": 80360,
+  "end_ms": 80520
+ },
+ {
+  "word": "貨",
+  "start_ms": 80520,
+  "end_ms": 80800
+ },
+ {
+  "word": "中",
+  "start_ms": 80800,
+  "end_ms": 80980
+ },
+ {
+  "word": "只是",
+  "start_ms": 80980,
+  "end_ms": 81440
+ },
+ {
+  "word": "本",
+  "start_ms": 81440,
+  "end_ms": 81760
+ },
+ {
+  "word": "來",
+  "start_ms": 81760,
+  "end_ms": 81960
+ },
+ {
+  "word": "該",
+  "start_ms": 81960,
+  "end_ms": 82200
+ },
+ {
+  "word": "分享",
+  "start_ms": 82200,
+  "end_ms": 82580
+ },
+ {
+  "word": "把",
+  "start_ms": 82580,
+  "end_ms": 82880
+ },
+ {
+  "word": "工",
+  "start_ms": 82880,
+  "end_ms": 83180
+ },
+ {
+  "word": "具",
+  "start_ms": 83180,
+  "end_ms": 83320
+ },
+ {
+  "word": "交",
+  "start_ms": 83320,
+  "end_ms": 83580
+ },
+ {
+  "word": "到",
+  "start_ms": 83580,
+  "end_ms": 83800
+ },
+ {
+  "word": "更",
+  "start_ms": 83800,
+  "end_ms": 84080
+ },
+ {
+  "word": "多",
+  "start_ms": 84080,
+  "end_ms": 84280
+ },
+ {
+  "word": "人",
+  "start_ms": 84280,
+  "end_ms": 84520
+ },
+ {
+  "word": "手",
+  "start_ms": 84520,
+  "end_ms": 84760
+ },
+ {
+  "word": "裡",
+  "start_ms": 84760,
+  "end_ms": 85400
+ },
+ {
+  "word": "世界",
+  "start_ms": 85700,
+  "end_ms": 85920
+ },
+ {
+  "word": "都",
+  "start_ms": 85920,
+  "end_ms": 86260
+ },
+ {
+  "word": "多",
+  "start_ms": 86260,
+  "end_ms": 86420
+ },
+ {
+  "word": "點",
+  "start_ms": 86420,
+  "end_ms": 86640
+ },
+ {
+  "word": "兩",
+  "start_ms": 86640,
+  "end_ms": 87180
+ },
+ {
+  "word": "套",
+  "start_ms": 87180,
+  "end_ms": 87580
+ },
+ {
+  "word": "聽",
+  "start_ms": 90080,
+  "end_ms": 90600
+ },
+ {
+  "word": "說",
+  "start_ms": 90600,
+  "end_ms": 90840
+ },
+ {
+  "word": "對",
+  "start_ms": 90840,
+  "end_ms": 91140
+ },
+ {
+  "word": "面",
+  "start_ms": 91140,
+  "end_ms": 91360
+ },
+ {
+  "word": "也",
+  "start_ms": 91360,
+  "end_ms": 91640
+ },
+ {
+  "word": "在",
+  "start_ms": 91640,
+  "end_ms": 91800
+ },
+ {
+  "word": "講",
+  "start_ms": 91800,
+  "end_ms": 92020
+ },
+ {
+  "word": "規",
+  "start_ms": 92020,
+  "end_ms": 92360
+ },
+ {
+  "word": "矩",
+  "start_ms": 92360,
+  "end_ms": 92520
+ },
+ {
+  "word": "語",
+  "start_ms": 92740,
+  "end_ms": 92920
+ },
+ {
+  "word": "氣",
+  "start_ms": 92920,
+  "end_ms": 93160
+ },
+ {
+  "word": "特別",
+  "start_ms": 93160,
+  "end_ms": 93640
+ },
+ {
+  "word": "漂亮",
+  "start_ms": 93640,
+  "end_ms": 94220
+ },
+ {
+  "word": "數",
+  "start_ms": 94220,
+  "end_ms": 94540
+ },
+ {
+  "word": "據",
+  "start_ms": 94540,
+  "end_ms": 94800
+ },
+ {
+  "word": "要",
+  "start_ms": 94800,
+  "end_ms": 95040
+ },
+ {
+  "word": "分",
+  "start_ms": 95040,
+  "end_ms": 95300
+ },
+ {
+  "word": "清",
+  "start_ms": 95300,
+  "end_ms": 95540
+ },
+ {
+  "word": "來",
+  "start_ms": 95540,
+  "end_ms": 95820
+ },
+ {
+  "word": "源",
+  "start_ms": 95820,
+  "end_ms": 96020
+ },
+ {
+  "word": "版",
+  "start_ms": 96200,
+  "end_ms": 96280
+ },
+ {
+  "word": "權",
+  "start_ms": 96280,
+  "end_ms": 96460
+ },
+ {
+  "word": "也",
+  "start_ms": 96460,
+  "end_ms": 96800
+ },
+ {
+  "word": "該",
+  "start_ms": 96800,
+  "end_ms": 96960
+ },
+ {
+  "word": "有人",
+  "start_ms": 96960,
+  "end_ms": 97360
+ },
+ {
+  "word": "關",
+  "start_ms": 97360,
+  "end_ms": 97760
+ },
+ {
+  "word": "照",
+  "start_ms": 97760,
+  "end_ms": 98020
+ },
+ {
+  "word": "可",
+  "start_ms": 98020,
+  "end_ms": 98280
+ },
+ {
+  "word": "若",
+  "start_ms": 98280,
+  "end_ms": 98360
+ },
+ {
+  "word": "只",
+  "start_ms": 98360,
+  "end_ms": 98640
+ },
+ {
+  "word": "挑",
+  "start_ms": 98640,
+  "end_ms": 98800
+ },
+ {
+  "word": "別",
+  "start_ms": 98800,
+  "end_ms": 99080
+ },
+ {
+  "word": "人",
+  "start_ms": 99080,
+  "end_ms": 99300
+ },
+ {
+  "word": "毛",
+  "start_ms": 99300,
+  "end_ms": 99580
+ },
+ {
+  "word": "病",
+  "start_ms": 99580,
+  "end_ms": 99760
+ },
+ {
+  "word": "自己",
+  "start_ms": 100020,
+  "end_ms": 100200
+ },
+ {
+  "word": "拿",
+  "start_ms": 100200,
+  "end_ms": 100480
+ },
+ {
+  "word": "本",
+  "start_ms": 100480,
+  "end_ms": 100700
+ },
+ {
+  "word": "賬",
+  "start_ms": 100700,
+  "end_ms": 100940
+ },
+ {
+  "word": "不",
+  "start_ms": 100940,
+  "end_ms": 101240
+ },
+ {
+  "word": "翻",
+  "start_ms": 101240,
+  "end_ms": 101620
+ },
+ {
+  "word": "拿",
+  "start_ms": 101620,
+  "end_ms": 101880
+ },
+ {
+  "word": "著",
+  "start_ms": 101880,
+  "end_ms": 102140
+ },
+ {
+  "word": "糖",
+  "start_ms": 102140,
+  "end_ms": 102420
+ },
+ {
+  "word": "冷",
+  "start_ms": 102420,
+  "end_ms": 102580
+ },
+ {
+  "word": "立",
+  "start_ms": 102580,
+  "end_ms": 102860
+ },
+ {
+  "word": "刻",
+  "start_ms": 102860,
+  "end_ms": 103000
+ },
+ {
+  "word": "最",
+  "start_ms": 103000,
+  "end_ms": 103300
+ },
+ {
+  "word": "好",
+  "start_ms": 103300,
+  "end_ms": 103540
+ },
+ {
+  "word": "先",
+  "start_ms": 103540,
+  "end_ms": 103940
+ },
+ {
+  "word": "照",
+  "start_ms": 104180,
+  "end_ms": 104320
+ },
+ {
+  "word": "照",
+  "start_ms": 104320,
+  "end_ms": 104480
+ },
+ {
+  "word": "鏡",
+  "start_ms": 104480,
+  "end_ms": 104740
+ },
+ {
+  "word": "子",
+  "start_ms": 104740,
+  "end_ms": 104900
+ },
+ {
+  "word": "再",
+  "start_ms": 104900,
+  "end_ms": 105280
+ },
+ {
+  "word": "開",
+  "start_ms": 105280,
+  "end_ms": 105760
+ },
+ {
+  "word": "場",
+  "start_ms": 105760,
+  "end_ms": 106760
+ },
+ {
+  "word": "兩",
+  "start_ms": 107620,
+  "end_ms": 108140
+ },
+ {
+  "word": "聲",
+  "start_ms": 108140,
+  "end_ms": 108620
+ },
+ {
+  "word": "兩",
+  "start_ms": 108620,
+  "end_ms": 108960
+ },
+ {
+  "word": "聲",
+  "start_ms": 108960,
+  "end_ms": 109580
+ },
+ {
+  "word": "兩",
+  "start_ms": 109580,
+  "end_ms": 109820
+ },
+ {
+  "word": "組",
+  "start_ms": 109820,
+  "end_ms": 110080
+ },
+ {
+  "word": "登",
+  "start_ms": 110080,
+  "end_ms": 110400
+ },
+ {
+  "word": "場",
+  "start_ms": 110400,
+  "end_ms": 110680
+ },
+ {
+  "word": "大",
+  "start_ms": 110680,
+  "end_ms": 111300
+ },
+ {
+  "word": "飛",
+  "start_ms": 111300,
+  "end_ms": 111580
+ },
+ {
+  "word": "魚",
+  "start_ms": 111580,
+  "end_ms": 111940
+ },
+ {
+  "word": "把",
+  "start_ms": 111940,
+  "end_ms": 112200
+ },
+ {
+  "word": "新",
+  "start_ms": 112200,
+  "end_ms": 112700
+ },
+ {
+  "word": "價",
+  "start_ms": 112700,
+  "end_ms": 113060
+ },
+ {
+  "word": "幣",
+  "start_ms": 113060,
+  "end_ms": 113280
+ },
+ {
+  "word": "寫",
+  "start_ms": 113280,
+  "end_ms": 113580
+ },
+ {
+  "word": "在",
+  "start_ms": 113580,
+  "end_ms": 113820
+ },
+ {
+  "word": "臉",
+  "start_ms": 113820,
+  "end_ms": 114160
+ },
+ {
+  "word": "上",
+  "start_ms": 114160,
+  "end_ms": 115140
+ },
+ {
+  "word": "一",
+  "start_ms": 115140,
+  "end_ms": 115800
+ },
+ {
+  "word": "二",
+  "start_ms": 115800,
+  "end_ms": 116220
+ },
+ {
+  "word": "一",
+  "start_ms": 116220,
+  "end_ms": 116760
+ },
+ {
+  "word": "四",
+  "start_ms": 116760,
+  "end_ms": 117040
+ },
+ {
+  "word": "今天",
+  "start_ms": 117340,
+  "end_ms": 117520
+ },
+ {
+  "word": "最",
+  "start_ms": 117520,
+  "end_ms": 117820
+ },
+ {
+  "word": "能",
+  "start_ms": 117820,
+  "end_ms": 118140
+ },
+ {
+  "word": "打",
+  "start_ms": 118140,
+  "end_ms": 118520
+ },
+ {
+  "word": "讓",
+  "start_ms": 118520,
+  "end_ms": 118960
+ },
+ {
+  "word": "AI",
+  "start_ms": 118960,
+  "end_ms": 119400
+ },
+ {
+  "word": "的",
+  "start_ms": 119400,
+  "end_ms": 119720
+ },
+ {
+  "word": "門",
+  "start_ms": 119720,
+  "end_ms": 119940
+ },
+ {
+  "word": "票",
+  "start_ms": 119940,
+  "end_ms": 120100
+ },
+ {
+  "word": "別",
+  "start_ms": 120100,
+  "end_ms": 120440
+ },
+ {
+  "word": "貴",
+  "start_ms": 120440,
+  "end_ms": 120620
+ },
+ {
+  "word": "得",
+  "start_ms": 120620,
+  "end_ms": 120920
+ },
+ {
+  "word": "像",
+  "start_ms": 120920,
+  "end_ms": 121100
+ },
+ {
+  "word": "張",
+  "start_ms": 121100,
+  "end_ms": 121300
+ },
+ {
+  "word": "機",
+  "start_ms": 121300,
+  "end_ms": 121600
+ },
+ {
+  "word": "票",
+  "start_ms": 121600,
+  "end_ms": 122200
+ },
+ {
+  "word": "啊",
+  "start_ms": 122200,
+  "end_ms": 122880
+ },
+ {
+  "word": "兩",
+  "start_ms": 122880,
+  "end_ms": 123040
+ },
+ {
+  "word": "字",
+  "start_ms": 123040,
+  "end_ms": 123200
+ },
+ {
+  "word": "座",
+  "start_ms": 123200,
+  "end_ms": 123520
+ },
+ {
+  "word": "鎮",
+  "start_ms": 123520,
+  "end_ms": 123980
+ },
+ {
+  "word": "笑",
+  "start_ms": 124300,
+  "end_ms": 124380
+ },
+ {
+  "word": "著",
+  "start_ms": 124380,
+  "end_ms": 124600
+ },
+ {
+  "word": "把",
+  "start_ms": 124600,
+  "end_ms": 124880
+ },
+ {
+  "word": "局",
+  "start_ms": 124880,
+  "end_ms": 125320
+ },
+ {
+  "word": "抗",
+  "start_ms": 125320,
+  "end_ms": 125700
+ },
+ {
+  "word": "讓",
+  "start_ms": 125700,
+  "end_ms": 125960
+ },
+ {
+  "word": "更",
+  "start_ms": 125960,
+  "end_ms": 126300
+ },
+ {
+  "word": "多",
+  "start_ms": 126300,
+  "end_ms": 126540
+ },
+ {
+  "word": "普",
+  "start_ms": 126540,
+  "end_ms": 126800
+ },
+ {
+  "word": "通",
+  "start_ms": 126800,
+  "end_ms": 126900
+ },
+ {
+  "word": "人",
+  "start_ms": 126900,
+  "end_ms": 127380
+ },
+ {
+  "word": "也",
+  "start_ms": 127380,
+  "end_ms": 127720
+ },
+ {
+  "word": "能",
+  "start_ms": 127720,
+  "end_ms": 127940
+ },
+ {
+  "word": "用",
+  "start_ms": 127940,
+  "end_ms": 128140
+ },
+ {
+  "word": "上",
+  "start_ms": 128140,
+  "end_ms": 128340
+ },
+ {
+  "word": "好",
+  "start_ms": 128340,
+  "end_ms": 128620
+ },
+ {
+  "word": "幫",
+  "start_ms": 128620,
+  "end_ms": 128780
+ },
+ {
+  "word": "手",
+  "start_ms": 128780,
+  "end_ms": 129060
+ },
+ {
+  "word": "一",
+  "start_ms": 129060,
+  "end_ms": 129420
+ },
+ {
+  "word": "場",
+  "start_ms": 129420,
+  "end_ms": 130080
+ },
+ {
+  "word": "不",
+  "start_ms": 130080,
+  "end_ms": 130540
+ },
+ {
+  "word": "靠",
+  "start_ms": 130540,
+  "end_ms": 130680
+ },
+ {
+  "word": "三",
+  "start_ms": 130680,
+  "end_ms": 131020
+ },
+ {
+  "word": "門",
+  "start_ms": 131020,
+  "end_ms": 131160
+ },
+ {
+  "word": "鶯",
+  "start_ms": 131160,
+  "end_ms": 131580
+ },
+ {
+  "word": "只",
+  "start_ms": 131740,
+  "end_ms": 131860
+ },
+ {
+  "word": "靠",
+  "start_ms": 131860,
+  "end_ms": 132080
+ },
+ {
+  "word": "本",
+  "start_ms": 132080,
+  "end_ms": 132440
+ },
+ {
+  "word": "事",
+  "start_ms": 132440,
+  "end_ms": 132880
+ },
+ {
+  "word": "講",
+  "start_ms": 132880,
+  "end_ms": 133240
+ },
+ {
+  "word": "這",
+  "start_ms": 133240,
+  "end_ms": 133780
+ },
+ {
+  "word": "條",
+  "start_ms": 133780,
+  "end_ms": 134020
+ },
+ {
+  "word": "魚",
+  "start_ms": 134020,
+  "end_ms": 134560
+ },
+ {
+  "word": "有",
+  "start_ms": 134560,
+  "end_ms": 134720
+ },
+ {
+  "word": "得",
+  "start_ms": 134720,
+  "end_ms": 135100
+ },
+ {
+  "word": "問",
+  "start_ms": 135100,
+  "end_ms": 136100
+ },
+ {
+  "word": "浪",
+  "start_ms": 136460,
+  "end_ms": 136520
+ },
+ {
+  "word": "再",
+  "start_ms": 136520,
+  "end_ms": 136800
+ },
+ {
+  "word": "大",
+  "start_ms": 136800,
+  "end_ms": 137080
+ },
+ {
+  "word": "也",
+  "start_ms": 137080,
+  "end_ms": 137280
+ },
+ {
+  "word": "不",
+  "start_ms": 137280,
+  "end_ms": 137580
+ },
+ {
+  "word": "慌",
+  "start_ms": 137580,
+  "end_ms": 138100
+ },
+ {
+  "word": "我也",
+  "start_ms": 140900,
+  "end_ms": 141380
+ },
+ {
+  "word": "不是",
+  "start_ms": 141380,
+  "end_ms": 141860
+ },
+ {
+  "word": "沒",
+  "start_ms": 141860,
+  "end_ms": 142200
+ },
+ {
+  "word": "等",
+  "start_ms": 142200,
+  "end_ms": 142340
+ },
+ {
+  "word": "過",
+  "start_ms": 142340,
+  "end_ms": 142860
+ },
+ {
+  "word": "更",
+  "start_ms": 142980,
+  "end_ms": 143140
+ },
+ {
+  "word": "新",
+  "start_ms": 143140,
+  "end_ms": 143340
+ },
+ {
+  "word": "等",
+  "start_ms": 143340,
+  "end_ms": 143640
+ },
+ {
+  "word": "到",
+  "start_ms": 143640,
+  "end_ms": 143800
+ },
+ {
+  "word": "茶",
+  "start_ms": 143800,
+  "end_ms": 144120
+ },
+ {
+  "word": "都",
+  "start_ms": 144120,
+  "end_ms": 144300
+ },
+ {
+  "word": "涼",
+  "start_ms": 144300,
+  "end_ms": 144700
+ },
+ {
+  "word": "差",
+  "start_ms": 144700,
+  "end_ms": 144900
+ },
+ {
+  "word": "點",
+  "start_ms": 144900,
+  "end_ms": 145000
+ },
+ {
+  "word": "把",
+  "start_ms": 145000,
+  "end_ms": 145220
+ },
+ {
+  "word": "涼",
+  "start_ms": 145220,
+  "end_ms": 145520
+ },
+ {
+  "word": "涼",
+  "start_ms": 145520,
+  "end_ms": 145660
+ },
+ {
+  "word": "叫",
+  "start_ms": 145660,
+  "end_ms": 145940
+ },
+ {
+  "word": "成",
+  "start_ms": 145940,
+  "end_ms": 146140
+ },
+ {
+  "word": "小",
+  "start_ms": 146140,
+  "end_ms": 146440
+ },
+ {
+  "word": "男",
+  "start_ms": 146440,
+  "end_ms": 146680
+ },
+ {
+  "word": "涼",
+  "start_ms": 146680,
+  "end_ms": 146800
+ },
+ {
+  "word": "手",
+  "start_ms": 146800,
+  "end_ms": 147020
+ },
+ {
+  "word": "指",
+  "start_ms": 147020,
+  "end_ms": 147080
+ },
+ {
+  "word": "停",
+  "start_ms": 147080,
+  "end_ms": 147320
+ },
+ {
+  "word": "在",
+  "start_ms": 147320,
+  "end_ms": 147580
+ },
+ {
+  "word": "發",
+  "start_ms": 147580,
+  "end_ms": 147820
+ },
+ {
+  "word": "鬆",
+  "start_ms": 147820,
+  "end_ms": 148080
+ },
+ {
+  "word": "慌",
+  "start_ms": 148080,
+  "end_ms": 148240
+ },
+ {
+  "word": "可以",
+  "start_ms": 148240,
+  "end_ms": 148720
+ },
+ {
+  "word": "看",
+  "start_ms": 148720,
+  "end_ms": 148960
+ },
+ {
+  "word": "新",
+  "start_ms": 148960,
+  "end_ms": 149220
+ },
+ {
+  "word": "模",
+  "start_ms": 149220,
+  "end_ms": 149440
+ },
+ {
+  "word": "型",
+  "start_ms": 149440,
+  "end_ms": 149640
+ },
+ {
+  "word": "真",
+  "start_ms": 149640,
+  "end_ms": 149800
+ },
+ {
+  "word": "有",
+  "start_ms": 149800,
+  "end_ms": 149920
+ },
+ {
+  "word": "兩",
+  "start_ms": 149920,
+  "end_ms": 150160
+ },
+ {
+  "word": "下",
+  "start_ms": 150160,
+  "end_ms": 150360
+ },
+ {
+  "word": "吐",
+  "start_ms": 150360,
+  "end_ms": 150660
+ },
+ {
+  "word": "槽",
+  "start_ms": 150660,
+  "end_ms": 150820
+ },
+ {
+  "word": "先",
+  "start_ms": 151000,
+  "end_ms": 151160
+ },
+ {
+  "word": "收",
+  "start_ms": 151160,
+  "end_ms": 151280
+ },
+ {
+  "word": "進",
+  "start_ms": 151280,
+  "end_ms": 151560
+ },
+ {
+  "word": "抽",
+  "start_ms": 151560,
+  "end_ms": 151780
+ },
+ {
+  "word": "屜",
+  "start_ms": 151780,
+  "end_ms": 152040
+ },
+ {
+  "word": "涼",
+  "start_ms": 152040,
+  "end_ms": 152240
+ },
+ {
+  "word": "聞",
+  "start_ms": 152240,
+  "end_ms": 152500
+ },
+ {
+  "word": "風",
+  "start_ms": 152500,
+  "end_ms": 152700
+ },
+ {
+  "word": "吞",
+  "start_ms": 152700,
+  "end_ms": 152980
+ },
+ {
+  "word": "人",
+  "start_ms": 152980,
+  "end_ms": 153180
+ },
+ {
+  "word": "腸",
+  "start_ms": 153180,
+  "end_ms": 153380
+ },
+ {
+  "word": "到",
+  "start_ms": 153380,
+  "end_ms": 153680
+ },
+ {
+  "word": "這",
+  "start_ms": 153680,
+  "end_ms": 154040
+ },
+ {
+  "word": "先",
+  "start_ms": 154040,
+  "end_ms": 154340
+ },
+ {
+  "word": "把",
+  "start_ms": 154340,
+  "end_ms": 154580
+ },
+ {
+  "word": "功",
+  "start_ms": 154580,
+  "end_ms": 154840
+ },
+ {
+  "word": "勞",
+  "start_ms": 154840,
+  "end_ms": 155060
+ },
+ {
+  "word": "寄",
+  "start_ms": 155060,
+  "end_ms": 155260
+ },
+ {
+  "word": "給",
+  "start_ms": 155260,
+  "end_ms": 155500
+ },
+ {
+  "word": "團",
+  "start_ms": 155500,
+  "end_ms": 156080
+ },
+ {
+  "word": "隊",
+  "start_ms": 156080,
+  "end_ms": 158040
+ },
+ {
+  "word": "兩",
+  "start_ms": 158040,
+  "end_ms": 158780
+ },
+ {
+  "word": "聲",
+  "start_ms": 158780,
+  "end_ms": 159200
+ },
+ {
+  "word": "兩",
+  "start_ms": 159200,
+  "end_ms": 159520
+ },
+ {
+  "word": "聲",
+  "start_ms": 159520,
+  "end_ms": 160180
+ },
+ {
+  "word": "兩",
+  "start_ms": 160180,
+  "end_ms": 160420
+ },
+ {
+  "word": "組",
+  "start_ms": 160420,
+  "end_ms": 160640
+ },
+ {
+  "word": "登",
+  "start_ms": 160640,
+  "end_ms": 161000
+ },
+ {
+  "word": "場",
+  "start_ms": 161000,
+  "end_ms": 161300
+ },
+ {
+  "word": "大",
+  "start_ms": 161300,
+  "end_ms": 161900
+ },
+ {
+  "word": "飛",
+  "start_ms": 161900,
+  "end_ms": 162140
+ },
+ {
+  "word": "魚",
+  "start_ms": 162140,
+  "end_ms": 162520
+ },
+ {
+  "word": "把",
+  "start_ms": 162520,
+  "end_ms": 162760
+ },
+ {
+  "word": "新",
+  "start_ms": 162760,
+  "end_ms": 163280
+ },
+ {
+  "word": "價",
+  "start_ms": 163280,
+  "end_ms": 163640
+ },
+ {
+  "word": "幣",
+  "start_ms": 163640,
+  "end_ms": 163840
+ },
+ {
+  "word": "寫",
+  "start_ms": 163840,
+  "end_ms": 164200
+ },
+ {
+  "word": "在",
+  "start_ms": 164200,
+  "end_ms": 164420
+ },
+ {
+  "word": "臉",
+  "start_ms": 164420,
+  "end_ms": 164760
+ },
+ {
+  "word": "上",
+  "start_ms": 164760,
+  "end_ms": 165740
+ },
+ {
+  "word": "一",
+  "start_ms": 165740,
+  "end_ms": 166320
+ },
+ {
+  "word": "二",
+  "start_ms": 166320,
+  "end_ms": 166800
+ },
+ {
+  "word": "一",
+  "start_ms": 166800,
+  "end_ms": 167320
+ },
+ {
+  "word": "四",
+  "start_ms": 167320,
+  "end_ms": 167640
+ },
+ {
+  "word": "眼",
+  "start_ms": 167860,
+  "end_ms": 168000
+ },
+ {
+  "word": "下",
+  "start_ms": 168000,
+  "end_ms": 168140
+ },
+ {
+  "word": "最",
+  "start_ms": 168140,
+  "end_ms": 168420
+ },
+ {
+  "word": "能",
+  "start_ms": 168420,
+  "end_ms": 168720
+ },
+ {
+  "word": "打",
+  "start_ms": 168720,
+  "end_ms": 169120
+ },
+ {
+  "word": "讓",
+  "start_ms": 169120,
+  "end_ms": 169540
+ },
+ {
+  "word": "AI",
+  "start_ms": 169540,
+  "end_ms": 170020
+ },
+ {
+  "word": "的",
+  "start_ms": 170020,
+  "end_ms": 170320
+ },
+ {
+  "word": "門",
+  "start_ms": 170320,
+  "end_ms": 170560
+ },
+ {
+  "word": "票",
+  "start_ms": 170560,
+  "end_ms": 170700
+ },
+ {
+  "word": "別",
+  "start_ms": 170700,
+  "end_ms": 170980
+ },
+ {
+  "word": "貴",
+  "start_ms": 170980,
+  "end_ms": 171220
+ },
+ {
+  "word": "得",
+  "start_ms": 171220,
+  "end_ms": 171520
+ },
+ {
+  "word": "像",
+  "start_ms": 171520,
+  "end_ms": 171680
+ },
+ {
+  "word": "張",
+  "start_ms": 171680,
+  "end_ms": 171920
+ },
+ {
+  "word": "機",
+  "start_ms": 171920,
+  "end_ms": 172200
+ },
+ {
+  "word": "票",
+  "start_ms": 172200,
+  "end_ms": 172540
+ },
+ {
+  "word": "啊",
+  "start_ms": 172540,
+  "end_ms": 173460
+ },
+ {
+  "word": "兩",
+  "start_ms": 173460,
+  "end_ms": 173600
+ },
+ {
+  "word": "字",
+  "start_ms": 173600,
+  "end_ms": 173820
+ },
+ {
+  "word": "座",
+  "start_ms": 173820,
+  "end_ms": 174140
+ },
+ {
+  "word": "鎮",
+  "start_ms": 174140,
+  "end_ms": 174660
+ },
+ {
+  "word": "讚",
+  "start_ms": 174680,
+  "end_ms": 175040
+ },
+ {
+  "word": "把",
+  "start_ms": 175040,
+  "end_ms": 175200
+ },
+ {
+  "word": "這",
+  "start_ms": 175200,
+  "end_ms": 175460
+ },
+ {
+  "word": "局",
+  "start_ms": 175460,
+  "end_ms": 175940
+ },
+ {
+  "word": "抗",
+  "start_ms": 175940,
+  "end_ms": 176500
+ },
+ {
+  "word": "守",
+  "start_ms": 176500,
+  "end_ms": 176860
+ },
+ {
+  "word": "住",
+  "start_ms": 176860,
+  "end_ms": 177080
+ },
+ {
+  "word": "公",
+  "start_ms": 177080,
+  "end_ms": 177300
+ },
+ {
+  "word": "平",
+  "start_ms": 177300,
+  "end_ms": 177560
+ },
+ {
+  "word": "使",
+  "start_ms": 177560,
+  "end_ms": 177840
+ },
+ {
+  "word": "用",
+  "start_ms": 177840,
+  "end_ms": 177980
+ },
+ {
+  "word": "讓",
+  "start_ms": 177980,
+  "end_ms": 178220
+ },
+ {
+  "word": "好",
+  "start_ms": 178220,
+  "end_ms": 178540
+ },
+ {
+  "word": "工",
+  "start_ms": 178540,
+  "end_ms": 178760
+ },
+ {
+  "word": "具",
+  "start_ms": 178760,
+  "end_ms": 178920
+ },
+ {
+  "word": "不",
+  "start_ms": 178920,
+  "end_ms": 179300
+ },
+ {
+  "word": "知",
+  "start_ms": 179300,
+  "end_ms": 179440
+ },
+ {
+  "word": "屬",
+  "start_ms": 179440,
+  "end_ms": 179720
+ },
+ {
+  "word": "於",
+  "start_ms": 179720,
+  "end_ms": 179940
+ },
+ {
+  "word": "誰",
+  "start_ms": 179940,
+  "end_ms": 180220
+ },
+ {
+  "word": "的",
+  "start_ms": 180220,
+  "end_ms": 180420
+ },
+ {
+  "word": "強",
+  "start_ms": 180420,
+  "end_ms": 180760
+ },
+ {
+  "word": "中",
+  "start_ms": 180760,
+  "end_ms": 181140
+ },
+ {
+  "word": "美",
+  "start_ms": 181140,
+  "end_ms": 181320
+ },
+ {
+  "word": "交",
+  "start_ms": 181320,
+  "end_ms": 181580
+ },
+ {
+  "word": "鋒",
+  "start_ms": 181580,
+  "end_ms": 181740
+ },
+ {
+  "word": "別",
+  "start_ms": 181740,
+  "end_ms": 182020
+ },
+ {
+  "word": "把",
+  "start_ms": 182020,
+  "end_ms": 182220
+ },
+ {
+  "word": "人",
+  "start_ms": 182220,
+  "end_ms": 182520
+ },
+ {
+  "word": "類",
+  "start_ms": 182520,
+  "end_ms": 182720
+ },
+ {
+  "word": "也",
+  "start_ms": 182720,
+  "end_ms": 182960
+ },
+ {
+  "word": "分",
+  "start_ms": 182960,
+  "end_ms": 183200
+ },
+ {
+  "word": "成",
+  "start_ms": 183200,
+  "end_ms": 183400
+ },
+ {
+  "word": "兩",
+  "start_ms": 183400,
+  "end_ms": 183680
+ },
+ {
+  "word": "邊",
+  "start_ms": 183680,
+  "end_ms": 183940
+ },
+ {
+  "word": "的",
+  "start_ms": 183940,
+  "end_ms": 184220
+ },
+ {
+  "word": "觀眾",
+  "start_ms": 184220,
+  "end_ms": 184520
+ },
+ {
+  "word": "心",
+  "start_ms": 184520,
+  "end_ms": 186480
+ },
+ {
+  "word": "願",
+  "start_ms": 186480,
+  "end_ms": 186840
+ },
+ {
+  "word": "每",
+  "start_ms": 186840,
+  "end_ms": 187240
+ },
+ {
+  "word": "個人",
+  "start_ms": 187240,
+  "end_ms": 187540
+ },
+ {
+  "word": "都",
+  "start_ms": 187540,
+  "end_ms": 187940
+ },
+ {
+  "word": "能",
+  "start_ms": 187940,
+  "end_ms": 188180
+ },
+ {
+  "word": "上",
+  "start_ms": 188180,
+  "end_ms": 188440
+ },
+ {
+  "word": "場",
+  "start_ms": 188440,
+  "end_ms": 189620
+ },
+ {
+  "word": "學",
+  "start_ms": 189620,
+  "end_ms": 190060
+ },
+ {
+  "word": "會",
+  "start_ms": 190060,
+  "end_ms": 190980
+ },
+ {
+  "word": "創",
+  "start_ms": 190980,
+  "end_ms": 191420
+ },
+ {
+  "word": "造",
+  "start_ms": 191420,
+  "end_ms": 191580
+ },
+ {
+  "word": "發",
+  "start_ms": 191580,
+  "end_ms": 191920
+ },
+ {
+  "word": "光",
+  "start_ms": 191920,
+  "end_ms": 193120
+ },
+ {
+  "word": "兩",
+  "start_ms": 193800,
+  "end_ms": 194360
+ },
+ {
+  "word": "數",
+  "start_ms": 194360,
+  "end_ms": 194860
+ },
+ {
+  "word": "兩",
+  "start_ms": 194860,
+  "end_ms": 195420
+ },
+ {
+  "word": "兩",
+  "start_ms": 195420,
+  "end_ms": 195780
+ },
+ {
+  "word": "更",
+  "start_ms": 195900,
+  "end_ms": 196080
+ },
+ {
+  "word": "新",
+  "start_ms": 196080,
+  "end_ms": 196260
+ },
+ {
+  "word": "別",
+  "start_ms": 196260,
+  "end_ms": 196500
+ },
+ {
+  "word": "太",
+  "start_ms": 196500,
+  "end_ms": 196840
+ },
+ {
+  "word": "慢",
+  "start_ms": 196840,
+  "end_ms": 197180
+ },
+ {
+  "word": "大",
+  "start_ms": 197180,
+  "end_ms": 197560
+ },
+ {
+  "word": "飛",
+  "start_ms": 197560,
+  "end_ms": 197780
+ },
+ {
+  "word": "魚",
+  "start_ms": 197780,
+  "end_ms": 198120
+ },
+ {
+  "word": "繼續",
+  "start_ms": 198120,
+  "end_ms": 198560
+ },
+ {
+  "word": "游",
+  "start_ms": 198560,
+  "end_ms": 199080
+ },
+ {
+  "word": "大家都",
+  "start_ms": 199320,
+  "end_ms": 199680
+ },
+ {
+  "word": "能",
+  "start_ms": 199680,
+  "end_ms": 200060
+ },
+ {
+  "word": "分",
+  "start_ms": 200060,
+  "end_ms": 200360
+ },
+ {
+  "word": "一",
+  "start_ms": 200360,
+  "end_ms": 200660
+ },
+ {
+  "word": "彎",
+  "start_ms": 200660,
+  "end_ms": 201400
+ },
+ {
+  "word": "一",
+  "start_ms": 201400,
+  "end_ms": 201980
+ },
+ {
+  "word": "二",
+  "start_ms": 201980,
+  "end_ms": 202400
+ },
+ {
+  "word": "一",
+  "start_ms": 202400,
+  "end_ms": 202900
+ },
+ {
+  "word": "四",
+  "start_ms": 202900,
+  "end_ms": 203080
+ },
+ {
+  "word": "暫",
+  "start_ms": 203220,
+  "end_ms": 203280
+ },
+ {
+  "word": "時",
+  "start_ms": 203280,
+  "end_ms": 203620
+ },
+ {
+  "word": "領",
+  "start_ms": 203620,
+  "end_ms": 203820
+ },
+ {
+  "word": "先",
+  "start_ms": 203820,
+  "end_ms": 204080
+ },
+ {
+  "word": "一",
+  "start_ms": 204080,
+  "end_ms": 204360
+ },
+ {
+  "word": "趟",
+  "start_ms": 204360,
+  "end_ms": 205060
+ },
+ {
+  "word": "下",
+  "start_ms": 205060,
+  "end_ms": 205420
+ },
+ {
+  "word": "回",
+  "start_ms": 205420,
+  "end_ms": 205640
+ },
+ {
+  "word": "再見",
+  "start_ms": 205640,
+  "end_ms": 206620
+ },
+ {
+  "word": "先",
+  "start_ms": 207180,
+  "end_ms": 207780
+ },
+ {
+  "word": "別",
+  "start_ms": 207780,
+  "end_ms": 208020
+ },
+ {
+  "word": "急",
+  "start_ms": 208020,
+  "end_ms": 208340
+ },
+ {
+  "word": "著",
+  "start_ms": 208340,
+  "end_ms": 208900
+ },
+ {
+  "word": "喊",
+  "start_ms": 208900,
+  "end_ms": 209220
+ },
+ {
+  "word": "小",
+  "start_ms": 209220,
+  "end_ms": 209420
+ },
+ {
+  "word": "男",
+  "start_ms": 209420,
+  "end_ms": 210000
+ },
+ {
+  "word": "涼",
+  "start_ms": 210000,
+  "end_ms": 210320
+ }
+]

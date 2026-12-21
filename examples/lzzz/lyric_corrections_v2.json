@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "source": "lin 修正：只把“小楠”改成“小难梁”；不合并“下回再见”与“先别急着喊小难梁”两句。",
+  "corrections": [
+    {
+      "shot": 17,
+      "old": "先别急着喊小楠",
+      "new": "先别急着喊小难梁",
+      "merge": false,
+      "lines": [
+        {"text": "下回再见", "start_ms": 205060, "end_ms": 206620},
+        {"text": "先别急着喊小难梁", "start_ms": 207180, "end_ms": 210320}
+      ],
+      "applied_in": "qa/subtitle/lzzz_lines_v3.json -> qa/subtitle/lzzz_tail_194_v3.hook -> out/lzzz_mv_v9_sub_v3.mp4",
+      "note": "小难梁三字时间 209220-209420 / 209420-210000 / 210000-210320；两句保持独立，206.62-207.18 为间奏空白。"
+    }
+  ]
+}

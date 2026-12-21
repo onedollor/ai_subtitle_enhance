@@ -1,0 +1,2 @@
+kara-templater==2.5.0
+pypinyin>=0.51

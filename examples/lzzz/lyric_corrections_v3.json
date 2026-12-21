@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-21",
+  "source": "lin: 1214→1214（保留数字）；尾句只改小难梁、不合并；梁文峰按本人名梁文锋",
+  "base": "examples/lzzz/lyrics.txt",
+  "fixes": [
+    {
+      "old": "梁文峰",
+      "new": "梁文锋",
+      "reason": "本人名；txt 疑笔误"
+    },
+    {
+      "old": "一二一四",
+      "new": "1214",
+      "reason": "lin 要求保留数字"
+    },
+    {
+      "old": "下回再见——先别急着喊小难梁",
+      "new": [
+        "下回再见",
+        "先别急着喊小难梁"
+      ],
+      "reason": "lin 要求拆两条、不合并"
+    }
+  ],
+  "output": "examples/lzzz/lzzz_lines_v5.json"
+}

@@ -18,20 +18,28 @@ def py_token(ch):
 def pinyin(text):
     return " ".join(py_token(c) for c in text).upper()
 
+PUNCT_END=set('，。、！？：；—…”’）)》」』】"')
+
 def load_lines(path):
     lines=json.load(open(path,encoding="utf-8"))
-    prev_end=None
-    for i,ln in enumerate(lines):
-        ch=ln["chars"]
-        for c in ch:
+    for ln in lines:
+        for c in ln["chars"]:
             if c["end_ms"]<=c["start_ms"]: c["end_ms"]=c["start_ms"]+30
-        if prev_end is not None:
-            need=prev_end+80
-            if ch[0]["start_ms"]<need:
-                delta=need-ch[0]["start_ms"]
-                for c in ch: c["start_ms"]+=delta; c["end_ms"]+=delta
-        ln["start_ms"]=ch[0]["start_ms"]; ln["end_ms"]=ch[-1]["end_ms"]
-        prev_end=ln["end_ms"]
+    # Keep audio-aligned starts. Enforce 40ms display gap by trimming the previous
+    # line's tail; if the previous line ends in punctuation (e.g. ——), shift the
+    # next line once. Never propagate a cumulative shift.
+    for i in range(len(lines)-1):
+        a=lines[i]; b=lines[i+1]; ch=a["chars"]
+        if ch[-1]["end_ms"]+60 > b["chars"][0]["start_ms"]:
+            if ch[-1]["ch"] in PUNCT_END:
+                delta=ch[-1]["end_ms"]+60-b["chars"][0]["start_ms"]
+                for c in b["chars"]: c["start_ms"]+=delta; c["end_ms"]+=delta
+            else:
+                limit=b["chars"][0]["start_ms"]-60
+                ch[-1]["end_ms"]=max(ch[-1]["start_ms"]+10, min(ch[-1]["end_ms"], limit))
+        a["start_ms"]=ch[0]["start_ms"]; a["end_ms"]=ch[-1]["end_ms"]
+    for ln in lines:
+        ch=ln["chars"]; ln["start_ms"]=ch[0]["start_ms"]; ln["end_ms"]=ch[-1]["end_ms"]
     return lines
 
 def build(lines_path, out_path, size=88.0, py_size=32.0):

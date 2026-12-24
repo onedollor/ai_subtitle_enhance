@@ -51,6 +51,11 @@ def build(lines_path, out_path, size=88.0, py_size=32.0):
         while k < len(chars):
             if chars[k]["ch"]=="—" and k+1 < len(chars) and chars[k+1]["ch"]=="—":
                 u.append(LyricUnit(k,k+2,(LyricSegment(chars[k]["start_ms"]/1000.0,chars[k+1]["end_ms"]/1000.0),))); k+=2
+            elif chars[k]["ch"].isascii() and chars[k]["ch"].isalnum():
+                # latin/digit runs are one shaped cluster: keep them whole
+                j=k
+                while j < len(chars) and chars[j]["ch"].isascii() and chars[j]["ch"].isalnum(): j+=1
+                u.append(LyricUnit(k,j,(LyricSegment(chars[k]["start_ms"]/1000.0,chars[j-1]["end_ms"]/1000.0),))); k=j
             else:
                 c=chars[k]; u.append(LyricUnit(k,k+1,(LyricSegment(c["start_ms"]/1000.0,c["end_ms"]/1000.0),))); k+=1
         units=tuple(u)

@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yu_le 新闻字幕增强研究</title>
+<style>
+  :root{--bg:#0b1220;--card:#121b2d;--line:#24314a;--fg:#e8eefb;--muted:#9fb0cc;--gold:#ffd35e;--blue:#4da3ff;--rose:#ff8fa8;--green:#6ee7a8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+  header{padding:38px 6vw 26px;background:linear-gradient(135deg,#10233d,#0b1220 65%);border-bottom:1px solid var(--line)}
+  header h1{margin:0 0 8px;font-size:30px;letter-spacing:.5px}
+  header p{margin:0;color:var(--muted)}
+  .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{display:inline-block;background:#1a2942;border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--muted)}
+  main{max-width:1180px;margin:0 auto;padding:28px 6vw 80px}
+  section{margin:34px 0}
+  h2{font-size:22px;margin:0 0 14px;padding-left:12px;border-left:4px solid var(--gold)}
+  h3{font-size:17px;margin:22px 0 8px;color:#cfe0ff}
+  p{margin:8px 0}
+  a{color:#8cc8ff}
+  code{background:#0a1526;border:1px solid var(--line);border-radius:4px;padding:1px 6px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#d9e7ff}
+  pre{background:#081120;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow:auto;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace;color:#cfe0ff}
+  .callout{background:linear-gradient(135deg,#14273f,#101a2c);border:1px solid #2c4468;border-radius:14px;padding:18px 22px}
+  .callout ul{margin:8px 0 0;padding-left:20px}
+  .callout li{margin:6px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:860px){.grid2{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+  th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600;background:#0f1a2c}
+  tr:hover td{background:#101c31}
+  figure{margin:14px 0;background:#0a1526;border:1px solid var(--line);border-radius:12px;padding:10px}
+  figure img,figure video{width:100%;display:block;border-radius:8px}
+  figcaption{color:var(--muted);font-size:13.5px;margin-top:8px}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .row figure{flex:1 1 320px}
+  .kv{display:grid;grid-template-columns:200px 1fr;gap:6px 14px;font-size:14.5px}
+  .kv div:nth-child(odd){color:var(--muted)}
+  .ok{color:var(--green)} .warn{color:var(--gold)}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+  .flow .step{background:#13233b;border:1px solid #2c4468;border-radius:10px;padding:8px 12px;font-size:14px}
+  .flow .arrow{color:var(--muted)}
+  ul{margin:8px 0}
+  li{margin:4px 0}
+  .small{font-size:13.5px;color:var(--muted)}
+  details{margin:10px 0;background:#0e1829;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+  summary{cursor:pointer;color:#cfe0ff}
+  footer{border-top:1px solid var(--line);padding:20px 6vw;color:var(--muted);font-size:13.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>yu_le 新闻字幕增强研究</h1>
+  <p>把 ai_subtitle_enhance（align_lyrics + kara-templater + libplacebo）接到每日 AI 新闻播报的字幕上</p>
+  <div class="meta">
+    <span class="tag">2026-12-21</span>
+    <span class="tag">yu_le 分支 20261221_yl</span>
+    <span class="tag">研究 + PoC 已验证</span>
+    <span class="tag">未改动当日产线</span>
+    <span class="tag">未提交 ai_subtitle_enhance</span>
+  </div>
+</header>
+<main>
+
+<section class="callout">
+  <h2 style="border:0;padding:0">结论（TL;DR）</h2>
+  <ul>
+    <li><b>当前问题</b>：字幕是「整句台词一次性挂 8–12 秒」。今天 12 条 = 12 个 cue，平均 <b>51.3 字</b>、<b>10.09 秒</b>。字号小（文楷 14），底板压住左侧标题和右侧名牌，没有分句、没有说话人区分、没有重点词。</li>
+    <li><b>新方案</b>：faster-whisper 词级时间 → 拼音 DP 对齐到「权威台词文本」→ jieba 词性分句（单行 ≤14 字）→ kara-templater 新闻风格 Hook（深蓝圆角底板、Noto Sans CJK SC Bold 54px、说话人色条、逐字扫金、可选关键词常亮金）→ libplacebo 烧录。</li>
+    <li><b>实测</b>：12 条 → <b>63 个 cue</b>，平均 <b>9.0 字</b> / <b>1.78 秒</b>（0.84–3.04 s）；全部 12 条 ASR 词时间 154 秒（CPU）；seg01/seg02 实片 PoC 完成；CPU lavapipe 烧 10.8 秒片段 67 秒。</li>
+    <li><b>建议</b>：以新样式作为默认字幕引擎，走 ai_news_fw feature 分支接入；保留旧 SRT/libass 作为回退开关。今天成片不动；如需，可在交付后用新字幕重烧一版做对比（不覆盖原片）。</li>
+  </ul>
+</section>
+
+<section>
+  <h2>1. 现状诊断</h2>
+  <p>现有字幕在 <code>assemble.py</code> 末尾生成并烧录：</p>
+  <ul>
+    <li>数据源只有 <code>segments.json</code> 的 <code>dialogue[].off/dur</code>（整句），没有逐字时间。</li>
+    <li>每条台词 → 1 条 SRT cue；文本 = 整句（42–60 字）。</li>
+    <li>libass 样式：<code>LXGW WenKai</code>、<code>FontSize=14</code>、<code>MarginV=28</code>、<code>BorderStyle=3</code>、半透明黑底。</li>
+    <li>标题（左下「条目N」）与名牌（右下「苏晴/陆远 · 主播」）由 drawtext 绘制，与字幕后烧层无避让关系。</li>
+  </ul>
+  <div class="row">
+    <figure><img src="../examples/news_demo/media/old_20261220_f20.png" alt="旧字幕 12-20 帧 1"><figcaption>12-20 成片：两行整句，小字，底板压住标题与名牌。</figcaption></figure>
+    <figure><img src="../examples/news_demo/media/old_20261220_f120.png" alt="旧字幕 12-20 帧 2"><figcaption>12-20 成片：54 字整句挂约 10 秒。</figcaption></figure>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">量化（2026-12-21，12 条）</h3>
+      <table>
+        <tr><th>指标</th><th>旧字幕</th><th>新字幕（PoC）</th></tr>
+        <tr><td>Cue 数</td><td>12</td><td><b>63</b></td></tr>
+        <tr><td>每 cue 字数</td><td>42–60（均 51.3）</td><td><b>2–14（均 9.0）</b></td></tr>
+        <tr><td>每 cue 时长</td><td>8.24–12.48 s（均 10.09）</td><td><b>0.84–3.04 s（均 1.78）</b></td></tr>
+        <tr><td>行数</td><td>自动折成 2 行</td><td>固定单行</td></tr>
+        <tr><td>与语音同步</td><td>整句同起同落</td><td>逐字 DP 对齐 + 扫金</td></tr>
+        <tr><td>说话人</td><td>同一样式</td><td>男蓝 / 女玫红色条</td></tr>
+        <tr><td>与标题/名牌</td><td>底板重叠</td><td>底板上移，避让</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">12-20 旧字幕更重</h3>
+      <p>12-20 共 13 条 cue，其中 11 条为 <b>61–75 字</b>，时长 11.0–13.4 秒；更早的素材同源。<br>
+      观众需要在 10 秒内读 60 字，还同时看两位主播表情——阅读负担过高。</p>
+      <p class="small">结论：先切句与对齐，再谈视觉。只换字体或颜色，不解决根本问题。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>2. 可复用的资产（ai_subtitle_enhance）</h2>
+  <table>
+    <tr><th>资产</th><th>能力</th><th>新闻用法</th></tr>
+    <tr><td><code>tools/align_lyrics.py</code></td><td>权威文本 ↔ ASR 逐字时间，拼音 DP；同音/近音容错（林允玲奖→林允领奖），错字/漏字插值；保留标点；输出逐字毫秒 JSON。</td><td><b>直接复用</b>。把歌词 txt 换成每条台词的 authoritative text。</td></tr>
+    <tr><td><code>tools/build_hook.py</code></td><td>kara-templater Document/Track：渐变、描边、外发光、WipeHighlight 扫金、ScalePulse、Scanline、粒子、转场。</td><td><b>复用框架，换新闻模板</b>。去掉拼音副行、粒子、弹跳与金属金。</td></tr>
+    <tr><td><code>tools/render_hook.sh</code></td><td>ffmpeg libplacebo + Vulkan 烧 Hook；GPU0 或 CPU lavapipe；绝对时间轴；可只重烧改动区间。</td><td><b>直接复用</b>。新闻成片在 tela 渲完后用 GPU0，或 CPU 回退。</td></tr>
+    <tr><td>字体清单</td><td>Smiley Sans、LXGW Marker、QIJI、Ma Shan Zheng、Noto CJK、LXGW WenKai（均 OFL）。</td><td>新闻选 <b>Noto Sans CJK SC Bold</b>；名牌/标题沿用 LXGW WenKai。</td></tr>
+    <tr><td>踩坑经验</td><td>行间 +80ms 累计漂移修复；双破折号须为单个 LyricUnit；ASR 中等模型 0.1–0.3 s 误差；GPU 忙时 CPU lavapipe。</td><td>分句间隙按 120ms 在字符时间层处理，不做整行累计偏移。</td></tr>
+  </table>
+  <p class="small">不建议照搬 MV 风格：拼音副行、星屑粒子、88px 宋体金属金、rise/弹跳属于「圣斗士 OP」质感，会压过新闻信息本身。</p>
+</section>
+
+<section>
+  <h2>3. 新字幕方案</h2>
+  <h3>3.1 数据流</h3>
+  <div class="flow">
+    <span class="step">segments.json 台词</span><span class="arrow">＋</span>
+    <span class="step">TTS wav</span><span class="arrow">→</span>
+    <span class="step">faster-whisper large-v3<br>词级时间</span><span class="arrow">→</span>
+    <span class="step">拼音 DP 对齐<br>逐字毫秒</span><span class="arrow">→</span>
+    <span class="step">引号感知分句<br>+ jieba 词性切行<br>≤14 字/行</span><span class="arrow">→</span>
+    <span class="step">cues.json</span><span class="arrow">→</span>
+    <span class="step">kara Hook<br>新闻模板</span><span class="arrow">→</span>
+    <span class="step">libplacebo 烧录</span><span class="arrow">→</span>
+    <span class="step">成片 + SRT</span>
+  </div>
+
+  <h3>3.2 分句规则（实测有效）</h3>
+  <ul>
+    <li><b>权威文本</b>：以 <code>segments.json</code> 台词为准；ASR 只提供时间。ASR 同音错字（李婉达/李宛妲、胡仙旭/胡先煦、那场/内场）由拼音 DP 吸收。</li>
+    <li><b>先按标点切</b>：<code>，。！？：；、</code>；但引号/括号内的标点不切（如「不会的，有我呢」整句保留）。</li>
+    <li><b>过长再按词切</b>：jieba posseg；评分偏向：虚词后（是/时/了/过）、右端接时间/地点/介词；避开：名词+名词（玄墨/丝绒）、行尾「的/地/得/着」、行首「的/了」、把「才/就/都」与「把/被」拆开、把「她/他」与「又/也」拆开。</li>
+    <li><b>保护</b>：《》、引号、数字/ASCII 串、双破折号内部不切。</li>
+    <li><b>显示规整</b>：去掉行尾弱标点（，。、；：）；保留？！与引号书名号；单行 ≤14 字。</li>
+    <li><b>间隙</b>：相邻 cue 在字符时间层留 120ms；淡入/淡出各 60ms，不累计漂移。</li>
+    <li><b>兜底</b>：若分句失败或对齐覆盖低，退回标点切分 + 按字数均分。</li>
+  </ul>
+
+  <h3>3.3 视觉规范（新闻版）</h3>
+  <table>
+    <tr><th>元素</th><th>规格</th></tr>
+    <tr><td>位置</td><td>单行居中；底板中心 y=904，底板高 116（y≈846–962），位于标题/名牌行（y≈980–1055）上方</td></tr>
+    <tr><td>底板</td><td>深蓝圆角矩形（圆角 28，宽=文本宽+132，680–1560），垂直渐变 #0E2A47→#051322，α≈0.93；1.6px 冰蓝描边（#7FB6FF α0.33）；底部投影</td></tr>
+    <tr><td>说话人色条</td><td>底板左侧 10×62 圆角条：男 #4DA3FF / 女 #FF8FA8</td></tr>
+    <tr><td>主文字</td><td>Noto Sans CJK SC Bold，54px；未读 #E3EDFB / 已读 #FFF（关键词模式）或 未读 #EAF2FF / 已读 #FFD35E（扫金模式）</td></tr>
+    <tr><td>高亮</td><td>WipeHighlight，feather 10px，角度 0°；逐字扫过；淡入/淡出 60ms</td></tr>
+    <tr><td>关键词（可选）</td><td>LyricEffect clock=display，常亮金 #FFD35E；其余词随语音变纯白</td></tr>
+    <tr><td>保留层</td><td>AI 生成徽标、条目标题、主播名牌沿用现有 drawtext；不复用 MV 的拼音/粒子/弹跳</td></tr>
+  </table>
+
+  <h3>3.4 关键词高亮策略</h3>
+  <ul>
+    <li><b>演示</b>：seg02 手动指定 黄景瑜/沈腾/李宛妲/胡先煦 → 人名常亮金，其余逐字变白。</li>
+    <li><b>建议默认</b>：自动只取《作品名》、“引号内容”、数字/百分比；人名列表按条目由配置 <code>subtitle.keywords</code> 给 1–3 个重点词，避免满屏金色。</li>
+    <li><b>可关</b>：<code>subtitle.emphasis: none|auto|list</code>。</li>
+  </ul>
+
+  <h3>3.5 接入每日管线（建议）</h3>
+  <ul>
+    <li><b>对齐</b>：<code>audio_gate.py</code> 已用 faster-whisper large-v3 转写每段；加 <code>word_timestamps=True</code> 并把词时间写入 <code>qa/asr_words/</code>，<b>不增加模型加载</b>。独立跑全 12 段实测 154 秒（CPU 10 线程）。</li>
+    <li><b>分句</b>：新增 <code>tools/news_subtitle.py</code>（对齐→分句→cues.json + SRT + hook）。依赖 jieba（装进 cuda-env 或 kara venv）。</li>
+    <li><b>烧录</b>：把 <code>assemble.py</code> 现有的「SRT→libass 二烧」替换为「Hook→libplacebo 二烧」；配置 <code>assemble.subtitle_engine: kara|libass</code>，默认 kara，libass 保留回退。音频仍 copy。</li>
+    <li><b>时间轴</b>：Hook 用成片绝对时间；段起点沿用 assemble 的 <code>t0</code>，非首段减 1 帧（1/24s）；段间 120ms 间隙在分句阶段处理。</li>
+    <li><b>SRT 旁路</b>：<code>youtube_pack.py</code> 的 <code>subs.srt</code> 改为同一份 cues.json（63 条），与画面一致；<code>upload_captions</code> 为 true 时可上传。</li>
+    <li><b>框架纪律</b>：改 ai_news_fw 走 feature 分支，提交由 lin 合并；不直接改 dev。</li>
+  </ul>
+
+  <h3>3.6 回退与 QA</h3>
+  <ul>
+    <li>回退顺序：kara Hook → libass 分句样式（无需 GPU）→ 旧整句 SRT。</li>
+    <li>QA：OCR/VLM 抽 6–10 个时间点；cue 数/时长/字数审计；首末字与音频起止核对；底板与标题/名牌不重叠；成片分辨率/LUFS 复核。</li>
+    <li>类似 lzzz 的「只重烧改动区间」：若只改少数条目，可按关键帧切段重烧；不确定时整片重烧。</li>
+  </ul>
+</section>
+
+<section>
+  <h2>4. PoC 实测</h2>
+  <h3>4.1 演示视频（10.8 s / 11.7 s 单镜，CPU Vulkan 渲染）</h3>
+  <div class="row">
+    <figure>
+      <video controls preload="metadata" src="../examples/news_demo/media/seg01_sub_v1.mp4"></video>
+      <figcaption><b>seg01（苏晴，扫金模式）</b>：5 cues；白字逐字扫金；玫红色条。<a href="../examples/news_demo/media/seg01_sub_v1.mp4">下载/打开</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata" src="../examples/news_demo/media/seg02_kw_v1.mp4"></video>
+      <figcaption><b>seg02（陆远，关键词模式）</b>：6 cues；黄景瑜/沈腾等常亮金；蓝色条。<a href="../examples/news_demo/media/seg02_kw_v1.mp4">下载/打开</a></figcaption>
+    </figure>
+  </div>
+
+  <h3>4.2 旧 vs 新（同一镜、同一时刻）</h3>
+  <figure>
+    <img src="../examples/news_demo/media/seg02_compare_2s.png" alt="旧 vs 新 对比">
+    <figcaption>上：旧字幕（整句两行、小字、压住标题/名牌）；下：新字幕（单行大字、内容随语音推进、底板上移）。</figcaption>
+  </figure>
+  <figure>
+    <video controls preload="metadata" src="../examples/news_demo/media/seg02_side_by_side.mp4"></video>
+    <figcaption>并排对比视频（左旧 / 右新，同一音轨）。<a href="../examples/news_demo/media/seg02_side_by_side.mp4">打开视频</a></figcaption>
+  </figure>
+
+  <h3>4.3 帧样张</h3>
+  <div class="row">
+    <figure><img src="../examples/news_demo/media/seg01_new_f0.9.png" alt="seg01 0.9s"><figcaption>seg01 @0.9s：第 1 cue「昨晚我们说的星光大赏」扫金中。</figcaption></figure>
+    <figure><img src="../examples/news_demo/media/seg01_new_f2.4.png" alt="seg01 2.4s"><figcaption>seg01 @2.4s：第 2 cue，长句被拆成单行。</figcaption></figure>
+    <figure><img src="../examples/news_demo/media/seg01_new_f8.2.png" alt="seg01 8.2s"><figcaption>seg01 @8.2s：末 cue；底板与名牌/标题不重叠。</figcaption></figure>
+  </div>
+  <div class="row">
+    <figure><img src="../examples/news_demo/media/seg02_old_f2.4.png" alt="seg02 旧帧"><figcaption>seg02 旧字幕：整句 60 字，两行。</figcaption></figure>
+    <figure><img src="../examples/news_demo/media/seg02_kw_f4.2.png" alt="seg02 关键词帧"><figcaption>seg02 关键词模式：「黄景瑜」「沈腾」常亮金。</figcaption></figure>
+  </div>
+
+  <h3>4.4 对齐证据</h3>
+  <p>ASR 文本存在同音/近音错字，拼音 DP 能对齐回权威台词：</p>
+  <table>
+    <tr><th>段</th><th>ASR 识别（错字）</th><th>台词真源</th><th>对齐结果</th></tr>
+    <tr><td>seg01</td><td>林允<b>玲</b>奖、何<b>宇</b></td><td>林允<b>领</b>奖、何<b>与</b></td><td>逐字时间正确落到「领/与」</td></tr>
+    <tr><td>seg02</td><td>李<b>婉</b>达、胡<b>仙旭</b>、<b>那场</b></td><td>李<b>宛妲</b>、胡<b>先煦</b>、<b>内场</b></td><td>逐字时间正确落到「宛妲/先煦/内场」</td></tr>
+    <tr><td>seg04</td><td>（整句识别较准）</td><td>玄墨丝绒的非遗高定</td><td>按词切分，不拆「玄墨丝绒」</td></tr>
+  </table>
+  <p>全 12 条：首字均 0ms；末字结束在 7.8–12.24 s，音频时长 8.24–12.48 s，尾部静音 0.1–0.5 s，合理。总 cue 63；仅 1 条超过 3 s（3.04 s），3 条短于 1 s（0.84–0.94 s：挽剑 / 笑翻全场 / 孙俪发文说）。</p>
+
+  <h3>4.5 性能与成本（实测）</h3>
+  <table>
+    <tr><th>步骤</th><th>实测</th><th>备注</th></tr>
+    <tr><td>faster-whisper large-v3（CPU int8，10 线程）</td><td>全 12 条 154 秒</td><td>含模型加载；若并入 audio_gate，省去重复加载</td></tr>
+    <tr><td>拼音 DP + 分句</td><td>&lt;1 秒 / 条</td><td>纯 CPU</td></tr>
+    <tr><td>Hook 生成</td><td>约 1–2 秒 / 条</td><td>Hook 约 2.1–2.3 MB / 11 秒段</td></tr>
+    <tr><td>libplacebo 烧录（CPU lavapipe）</td><td>67 秒 / 10.8 秒片段（≈6.2× 实时）</td><td>全片 2.2 分钟约 14 分钟 CPU；GPU0 待测，预计更快</td></tr>
+    <tr><td>GPU0 烧录</td><td>待渲染结束后实测</td><td>tela 渲染期间不使用 gpu0；分时使用</td></tr>
+  </table>
+
+  <h3>4.6 12 条分句全表</h3>
+  <details open>
+    <summary>63 个 cue（点击展开/收起）</summary>
+    <table>
+      <tr><th>段</th><th>旧（字数/时长）</th><th>新 cue 数</th><th>最短–最长</th><th>分句文本</th></tr>
+      <tr><td>seg01 女</td><td>49 字 / 9.52 s</td><td>5</td><td>1.24–2.24 s</td><td>昨晚我们说的星光大赏 / 今天最火的是林允领奖时 / 被长裙绊倒在台上 / 何与一把扶住 / 她笑说摔了就再爬起来</td></tr>
+      <tr><td>seg02 男</td><td>60 字 / 11.68 s</td><td>6</td><td>1.20–2.72 s</td><td>星光大赏内场一段 / 没声音的画面火了 / 黄景瑜被按口型猜是问沈腾 / 李宛妲是不是胡先煦女朋友 / 沈腾还点了头 / 两边到今天都没回应</td></tr>
+      <tr><td>seg03 女</td><td>54 字 / 12.48 s</td><td>6</td><td>0.94–2.82 s</td><td>还是星光大赏 / 沈腾上台说好脱稿 / 转头就忘词又看错提词器 / 下台时还伸腿假绊宋亚轩 / 小宋顺势演个踉跄 / 笑翻全场</td></tr>
+      <tr><td>seg04 男</td><td>42 字 / 8.24 s</td><td>5</td><td>0.84–2.22 s</td><td>同场的吴磊穿一身 / 玄墨丝绒的非遗高定舞剑 / 挽剑 / 转花手一气呵成 / 网友说这才是少年侠气</td></tr>
+      <tr><td>seg05 女</td><td>49 字 / 9.68 s</td><td>5</td><td>1.26–2.06 s</td><td>昨天我们刚说过 / 王楚然辟谣和丞磊的绯闻 / 今天星光大赏内场 / 她又挽着黄景瑜的胳膊入场 / 两人一路有说有笑</td></tr>
+      <tr><td>seg06 男</td><td>58 字 / 10.56 s</td><td>5</td><td>1.00–2.64 s</td><td>之前说过的荣梓杉那件事 / 最新进展是《沙海之门》 / 制片人出来回应 / 说不知道这几年他经历了什么 / 还有几位女演员被传闻牵连</td></tr>
+      <tr><td>seg07 女</td><td>49 字 / 9.44 s</td><td>5</td><td>1.42–2.08 s</td><td>横店前两天下暴雪 / “横店暴雪必出爆剧” / 这话题冲上热搜第四 / 网友连《甄嬛传》的雪景 / 都翻出来押宝新剧</td></tr>
+      <tr><td>seg08 男</td><td>52 字 / 9.84 s</td><td>5</td><td>1.06–2.18 s</td><td>单依纯的“纯妹妹2.0”巡演 / 昨晚在北京国家体育馆收官 / 连开三场 / 最后一场还上了直播 / 不少艺人都去听现场</td></tr>
+      <tr><td>seg09 女</td><td>45 字 / 8.40 s</td><td>5</td><td>1.34–1.96 s</td><td>董洁带儿子顶顶 / 现身机场被拍到 / 顶顶个子已经超过妈妈 / 还留着一头长发 / 网友感慨一晃这么大了</td></tr>
+      <tr><td>seg10 男</td><td>54 字 / 11.12 s</td><td>6</td><td>0.90–3.04 s</td><td>孙俪发文说 / 十五岁的儿子等等 / 两个月蹿高近三厘米 / 自嘲按骨龄算快成全家最矮 / 邓超在评论区回 / “不会的，有我呢”</td></tr>
+      <tr><td>seg11 女</td><td>49 字 / 9.52 s</td><td>5</td><td>1.20–2.26 s</td><td>薛佳凝在视频节目里 / 正面回应不婚 / 说自己一个人过得挺自在 / 也否认了因为胡歌 / 那段感情才把心关上的说法</td></tr>
+      <tr><td>seg12 男</td><td>55 字 / 10.56 s</td><td>5</td><td>1.14–2.46 s</td><td>最后一条轻松的 / 马思纯晒九宫格 / 把和陈都灵的合影放在最中间 / 配文“我的朋友们，我的星光” / 网友说这姐妹情很甜</td></tr>
+    </table>
+  </details>
+</section>
+
+<section>
+  <h2>5. 风险与边界</h2>
+  <ul>
+    <li><b>ASR 时间误差</b>：词级时间 0.1–0.3 s，快句/连读更明显；对齐以语音为准，不保证逐字口型完全吻合。</li>
+    <li><b>jieba 分词</b>：专名/新词可能切错。已用引号/书名号/数字保护 + 词性评分；必要时给 <code>jieba.add_word</code> 加当日人名/作品名。</li>
+    <li><b>短 cue</b>：0.84–0.94 s 的 cue（挽剑 / 笑翻全场）略快；可在分句后合并 <0.9 s 的相邻 cue，或保留作节奏。</li>
+    <li><b>Hook 绝对时间轴</b>：不能对输入先 <code>-ss</code> 截段再套 Hook；必须从 0 整片渲染，或按关键帧分区重烧再拼。</li>
+    <li><b>依赖</b>：Vulkan/libplacebo、kara-templater 2.5.0、jieba、pypinyin、字体（OFL 可商用）；CPU 渲染较慢，生产建议 gpu0 分时。</li>
+    <li><b>关键词金色</b>：人名多时会花；建议每段 1–2 个重点词，或仅自动高亮《》/引号/数字。</li>
+    <li><b>今天不动产线</b>：当前 20261221_yl 正在渲 seg10–12；stage 9 仍用旧字幕。新方案只作为研究 PoC，避免中途改脚本带来风险。</li>
+  </ul>
+</section>
+
+<section>
+  <h2>6. 待你拍板</h2>
+  <table>
+    <tr><th>#</th><th>事项</th><th>选项</th><th>我的建议</th></tr>
+    <tr><td>1</td><td>字幕风格</td><td>A 扫金（seg01 视频） / B 关键词金（seg02 视频） / C 组合 / D 其他</td><td>B 作默认，A 作强调；先看视频</td></tr>
+    <tr><td>2</td><td>关键词策略</td><td>关闭 / 仅《》引号数字 / 人工列表</td><td>默认自动（《》引号数字）+ 人工列表可加 1–3 词</td></tr>
+    <tr><td>3</td><td>是否接入每日流程</td><td>12-22 起接入 / 先再试一版</td><td>接入，feature 分支 + 配置开关，旧 libass 回退</td></tr>
+    <tr><td>4</td><td>今天成片</td><td>不动 / 交付后用新字幕重烧一版对比（不覆盖）</td><td>交付后重烧一版对比；原片保留</td></tr>
+    <tr><td>5</td><td>PoC 是否入仓</td><td>提交到 ai_subtitle_enhance / 只留工作树</td><td>确认后提交 docs + examples/news_demo（媒体不入库）</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>7. 复现与文件</h2>
+  <p>脚本、对齐数据、媒体都在 <code>examples/news_demo/</code>；详细命令见 <a href="../examples/news_demo/README.md">README.md</a>。</p>
+  <pre># 1) 全 12 条 ASR 词时间（cuda-env）
+~/cuda-env/bin/python examples/news_demo/align_segments.py \
+  --branch /home/lin/workspace/yu_le/20261221_yl --out /tmp/news_align
+
+# 2) 拼音 DP 对齐（kara venv）
+for f in /tmp/news_align/seg*_l0.txt; do
+  sid=$(basename "$f" _l0.txt)
+  ~/.venvs/kara/bin/python tools/align_lyrics.py \
+    --lyrics-txt "$f" --asr-words /tmp/news_align/${sid}_l0_words.json \
+    --out /tmp/news_align/lines/${sid}.json
+done
+
+# 3) 生成 Hook
+~/.venvs/kara/bin/python examples/news_demo/build_news_demo.py \
+  --lines examples/news_demo/data/seg01_lines.json --out /tmp/seg01.hook --spk female
+
+# 4) 烧录（CPU；生产用 gpu-lock run --gpu 0）
+CPU=1 bash examples/news_demo/render_news_demo.sh \
+  /home/lin/workspace/yu_le/20261221_yl/renders/v2rep/seg01_v3.mp4 \
+  /tmp/seg01.hook /tmp/seg01_sub.mp4 \
+  examples/news_demo/overlays/seg01_title.txt examples/news_demo/overlays/seg01_name.txt</pre>
+  <div class="kv">
+    <div>报告页</div><div>本页（docs/news_subtitle_research.html）</div>
+    <div>演示说明</div><div><a href="../examples/news_demo/README.md">examples/news_demo/README.md</a></div>
+    <div>分句数据</div><div><a href="../examples/news_demo/data/chunks_all.json">data/chunks_all.json</a>（63 cues）</div>
+    <div>逐字对齐</div><div><a href="../examples/news_demo/data/alignment/seg01.json">data/alignment/seg01.json</a> 等 12 份</div>
+    <div>演示媒体</div><div><a href="../examples/news_demo/media/seg01_sub_v1.mp4">seg01_sub_v1.mp4</a>、<a href="../examples/news_demo/media/seg02_kw_v1.mp4">seg02_kw_v1.mp4</a>、<a href="../examples/news_demo/media/seg02_side_by_side.mp4">seg02_side_by_side.mp4</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>8. 本次改动清单</h2>
+  <ul>
+    <li><b>新增（ai_subtitle_enhance，未提交）</b>：<code>examples/news_demo/</code>（5 个脚本、README、对齐数据、分句数据、overlays、media）、<code>docs/news_subtitle_research.html</code>（本页）。</li>
+    <li><b>新增（yu_le 分支）</b>：<code>plan/notes.md</code> 追加研究记录与链接；未改动 <code>tools/</code>、<code>config/</code>、<code>script/</code>、<code>renders/</code>。</li>
+    <li><b>未做</b>：未改今天成片、未改 ai_news_fw、未提交/推送 ai_subtitle_enhance、未重烧今日成片。</li>
+    <li><b>临时件</b>：/tmp/subdemo、/tmp/subtest（演示中间文件）；工作树 <code>examples/news_demo/media</code> 含 49 MB 演示媒体，按约定不入库。</li>
+  </ul>
+</section>
+
+</main>
+<footer>
+  生成：2026-12-21 13:52（EST）· yu_le 20261221_yl 渲染期间研究 · 本地 HTTP：http://192.168.1.42:8124/ai_subtitle_enhance/docs/news_subtitle_research.html
+</footer>
+</body>
+</html>

@@ -135,3 +135,15 @@ Hook 的时间是**绝对时间**。不要用输入前 `-ss` 截段再套 Hook�
 ## 原词审查
 
 见 `docs/lzzz_lyrics_audit.html`：旧字幕 27 处修正对照、重点段落、最终 49 行时间表。
+
+## bdwqj 案例（《编到我弃剧》MV，2026-12-24）
+
+- 数据：`examples/bdwqj/`（`lyrics.txt` 原词 52 行/756 字；`asr_words_master_v1.json` faster-whisper large-v3 逐字时间；`bdwqj_lines_v1.json` 拼音 DP 对齐结果，52 行/756 字，`subtitle_qa.py` PASS）。
+- 对齐要点：全曲 ASR 把 12.86–13.76s 的「啦啦啦」听成 7 个「啦」，并把「挨了」并进 13.44–14.30s；对 10.8–18.0s 片段用 `initial_prompt` 重跑 ASR（large-v3 CPU）后得到「啦×3 / 挨 14200 / 了 14320 / 十 14400 … 到底 16800–17100」，合并回词表后重新 DP，第 3 行落在 14200–17100（原分镜 14300 起）。
+- 样式（`tools/build_hook_bdwqj.py`，比 lzzz 更灵动）：玫瑰金 × 腮粉 × 象牙白；Noto Serif CJK SC 88px，深酒红 `#2B1020` 5.2px 描边 + 玫瑰金 `#D68B62` 2.8px 第二描边 + 玫粉 `#FF7FB2` 外发光；未唱象牙白 `#FFF6EE`；唱到后横向渐变 `#FFEAD2→#FFAECB→#FF6E9F→#FFA46F→#FFDFB2`；WipeHighlight 玫瑰金 `#FFD7A6` + ScalePulse 1.11 + 扫描线；花瓣粒子（`kind=petal`, rate 24, size 0.34, 粉/金/象牙）；rise/fade 入场 stagger 0.24s；bpm 143.0。无拼音副行（lin 2026-12-24 定）。
+- 命令：
+  ```bash
+  python tools/build_hook_bdwqj.py examples/bdwqj/bdwqj_lines_v1.json build/bdwqj_full.hook --no-pinyin
+  bash tools/subtitle_render_hook.sh clean_master.mp4 build/bdwqj_full.hook out_kara.mp4
+  ```
+- 成片：在《编到我弃剧》首版成片上以 kara-templater 烧录；片头片名另以 ASS 叠加，母带 loudnorm -14 LUFS。

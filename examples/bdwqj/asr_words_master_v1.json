@@ -1,0 +1,3908 @@
+[
+ {
+  "word": "遥",
+  "start_ms": 0,
+  "end_ms": 460,
+  "prob": 0.426
+ },
+ {
+  "word": "控",
+  "start_ms": 460,
+  "end_ms": 660,
+  "prob": 0.862
+ },
+ {
+  "word": "器",
+  "start_ms": 660,
+  "end_ms": 840,
+  "prob": 0.771
+ },
+ {
+  "word": "在",
+  "start_ms": 840,
+  "end_ms": 1040,
+  "prob": 0.938
+ },
+ {
+  "word": "手",
+  "start_ms": 1040,
+  "end_ms": 1360,
+  "prob": 0.991
+ },
+ {
+  "word": "理",
+  "start_ms": 1600,
+  "end_ms": 3120,
+  "prob": 0.306
+ },
+ {
+  "word": "智",
+  "start_ms": 3120,
+  "end_ms": 3540,
+  "prob": 0.654
+ },
+ {
+  "word": "先",
+  "start_ms": 3540,
+  "end_ms": 3740,
+  "prob": 0.938
+ },
+ {
+  "word": "放",
+  "start_ms": 3740,
+  "end_ms": 3980,
+  "prob": 0.996
+ },
+ {
+  "word": "一",
+  "start_ms": 3980,
+  "end_ms": 4160,
+  "prob": 0.996
+ },
+ {
+  "word": "邊",
+  "start_ms": 4160,
+  "end_ms": 4440,
+  "prob": 0.76
+ },
+ {
+  "word": "我說",
+  "start_ms": 6300,
+  "end_ms": 6760,
+  "prob": 0.777
+ },
+ {
+  "word": "最後",
+  "start_ms": 6760,
+  "end_ms": 7220,
+  "prob": 0.838
+ },
+ {
+  "word": "一",
+  "start_ms": 7220,
+  "end_ms": 7520,
+  "prob": 0.989
+ },
+ {
+  "word": "集",
+  "start_ms": 7520,
+  "end_ms": 7800,
+  "prob": 0.861
+ },
+ {
+  "word": "嗯",
+  "start_ms": 8040,
+  "end_ms": 8400,
+  "prob": 0.748
+ },
+ {
+  "word": "這",
+  "start_ms": 8400,
+  "end_ms": 9700,
+  "prob": 0.712
+ },
+ {
+  "word": "話",
+  "start_ms": 9700,
+  "end_ms": 10060,
+  "prob": 0.999
+ },
+ {
+  "word": "說",
+  "start_ms": 10060,
+  "end_ms": 10440,
+  "prob": 0.919
+ },
+ {
+  "word": "了",
+  "start_ms": 10440,
+  "end_ms": 10700,
+  "prob": 0.997
+ },
+ {
+  "word": "三",
+  "start_ms": 10700,
+  "end_ms": 10840,
+  "prob": 0.972
+ },
+ {
+  "word": "天",
+  "start_ms": 10840,
+  "end_ms": 11220,
+  "prob": 0.999
+ },
+ {
+  "word": "啦",
+  "start_ms": 12860,
+  "end_ms": 13260,
+  "prob": 0.804
+ },
+ {
+  "word": "啦",
+  "start_ms": 13260,
+  "end_ms": 13440,
+  "prob": 0.936
+ },
+ {
+  "word": "啦",
+  "start_ms": 13440,
+  "end_ms": 13760,
+  "prob": 0.943
+ },
+ {
+  "word": "挨",
+  "start_ms": 14200,
+  "end_ms": 14320,
+  "prob": 0.006
+ },
+ {
+  "word": "了",
+  "start_ms": 14320,
+  "end_ms": 14400,
+  "prob": 0.052
+ },
+ {
+  "word": "十",
+  "start_ms": 14400,
+  "end_ms": 14580,
+  "prob": 0.308
+ },
+ {
+  "word": "刀",
+  "start_ms": 14580,
+  "end_ms": 14960,
+  "prob": 0.794
+ },
+ {
+  "word": "一",
+  "start_ms": 14960,
+  "end_ms": 15160,
+  "prob": 0.862
+ },
+ {
+  "word": "板",
+  "start_ms": 15160,
+  "end_ms": 15340,
+  "prob": 0.039
+ },
+ {
+  "word": "斧",
+  "start_ms": 15340,
+  "end_ms": 15560,
+  "prob": 0.561
+ },
+ {
+  "word": "半",
+  "start_ms": 15700,
+  "end_ms": 15940,
+  "prob": 0.642
+ },
+ {
+  "word": "死",
+  "start_ms": 15940,
+  "end_ms": 16160,
+  "prob": 0.969
+ },
+ {
+  "word": "不",
+  "start_ms": 16160,
+  "end_ms": 16340,
+  "prob": 0.811
+ },
+ {
+  "word": "活",
+  "start_ms": 16340,
+  "end_ms": 16600,
+  "prob": 0.917
+ },
+ {
+  "word": "撑",
+  "start_ms": 16600,
+  "end_ms": 16800,
+  "prob": 0.578
+ },
+ {
+  "word": "到底",
+  "start_ms": 16800,
+  "end_ms": 17100,
+  "prob": 0.979
+ },
+ {
+  "word": "醫",
+  "start_ms": 17180,
+  "end_ms": 17640,
+  "prob": 0.929
+ },
+ {
+  "word": "生",
+  "start_ms": 17640,
+  "end_ms": 17860,
+  "prob": 0.994
+ },
+ {
+  "word": "剛",
+  "start_ms": 17860,
+  "end_ms": 18000,
+  "prob": 0.971
+ },
+ {
+  "word": "說",
+  "start_ms": 18000,
+  "end_ms": 18260,
+  "prob": 0.989
+ },
+ {
+  "word": "沒",
+  "start_ms": 18260,
+  "end_ms": 18420,
+  "prob": 0.866
+ },
+ {
+  "word": "救",
+  "start_ms": 18420,
+  "end_ms": 18700,
+  "prob": 0.889
+ },
+ {
+  "word": "了",
+  "start_ms": 18700,
+  "end_ms": 18840,
+  "prob": 0.997
+ },
+ {
+  "word": "他",
+  "start_ms": 18840,
+  "end_ms": 19060,
+  "prob": 0.405
+ },
+ {
+  "word": "忽",
+  "start_ms": 19220,
+  "end_ms": 19320,
+  "prob": 0.993
+ },
+ {
+  "word": "然",
+  "start_ms": 19320,
+  "end_ms": 19560,
+  "prob": 1.0
+ },
+ {
+  "word": "睜",
+  "start_ms": 19560,
+  "end_ms": 19760,
+  "prob": 0.954
+ },
+ {
+  "word": "眼",
+  "start_ms": 19760,
+  "end_ms": 19920,
+  "prob": 0.993
+ },
+ {
+  "word": "說",
+  "start_ms": 19920,
+  "end_ms": 20100,
+  "prob": 0.992
+ },
+ {
+  "word": "別",
+  "start_ms": 20100,
+  "end_ms": 20340,
+  "prob": 0.92
+ },
+ {
+  "word": "急",
+  "start_ms": 20340,
+  "end_ms": 20580,
+  "prob": 0.99
+ },
+ {
+  "word": "明",
+  "start_ms": 20580,
+  "end_ms": 20960,
+  "prob": 0.655
+ },
+ {
+  "word": "明",
+  "start_ms": 20960,
+  "end_ms": 21220,
+  "prob": 0.996
+ },
+ {
+  "word": "一",
+  "start_ms": 21220,
+  "end_ms": 21420,
+  "prob": 0.747
+ },
+ {
+  "word": "槍",
+  "start_ms": 21420,
+  "end_ms": 21640,
+  "prob": 0.861
+ },
+ {
+  "word": "能",
+  "start_ms": 21640,
+  "end_ms": 21780,
+  "prob": 0.936
+ },
+ {
+  "word": "解",
+  "start_ms": 21780,
+  "end_ms": 22000,
+  "prob": 0.995
+ },
+ {
+  "word": "決",
+  "start_ms": 22000,
+  "end_ms": 22300,
+  "prob": 0.999
+ },
+ {
+  "word": "偏",
+  "start_ms": 22360,
+  "end_ms": 22700,
+  "prob": 0.947
+ },
+ {
+  "word": "要",
+  "start_ms": 22700,
+  "end_ms": 22900,
+  "prob": 0.997
+ },
+ {
+  "word": "手",
+  "start_ms": 22900,
+  "end_ms": 23060,
+  "prob": 0.886
+ },
+ {
+  "word": "槍",
+  "start_ms": 23060,
+  "end_ms": 23320,
+  "prob": 0.918
+ },
+ {
+  "word": "拼",
+  "start_ms": 23320,
+  "end_ms": 23520,
+  "prob": 0.935
+ },
+ {
+  "word": "刺",
+  "start_ms": 23520,
+  "end_ms": 23700,
+  "prob": 0.858
+ },
+ {
+  "word": "到",
+  "start_ms": 23700,
+  "end_ms": 23960,
+  "prob": 0.896
+ },
+ {
+  "word": "壞",
+  "start_ms": 23960,
+  "end_ms": 24360,
+  "prob": 0.972
+ },
+ {
+  "word": "人",
+  "start_ms": 24360,
+  "end_ms": 24580,
+  "prob": 1.0
+ },
+ {
+  "word": "站",
+  "start_ms": 24580,
+  "end_ms": 24760,
+  "prob": 0.129
+ },
+ {
+  "word": "著",
+  "start_ms": 24760,
+  "end_ms": 24940,
+  "prob": 0.966
+ },
+ {
+  "word": "等",
+  "start_ms": 24940,
+  "end_ms": 25120,
+  "prob": 0.966
+ },
+ {
+  "word": "流",
+  "start_ms": 25120,
+  "end_ms": 25340,
+  "prob": 0.919
+ },
+ {
+  "word": "程",
+  "start_ms": 25340,
+  "end_ms": 25520,
+  "prob": 0.953
+ },
+ {
+  "word": "我",
+  "start_ms": 25520,
+  "end_ms": 25780,
+  "prob": 0.612
+ },
+ {
+  "word": "在",
+  "start_ms": 25780,
+  "end_ms": 25960,
+  "prob": 0.976
+ },
+ {
+  "word": "屏",
+  "start_ms": 25960,
+  "end_ms": 26240,
+  "prob": 0.985
+ },
+ {
+  "word": "幕",
+  "start_ms": 26240,
+  "end_ms": 26440,
+  "prob": 1.0
+ },
+ {
+  "word": "前",
+  "start_ms": 26440,
+  "end_ms": 26660,
+  "prob": 0.863
+ },
+ {
+  "word": "感",
+  "start_ms": 26660,
+  "end_ms": 26880,
+  "prob": 0.53
+ },
+ {
+  "word": "察",
+  "start_ms": 26880,
+  "end_ms": 27060,
+  "prob": 0.444
+ },
+ {
+  "word": "機",
+  "start_ms": 27060,
+  "end_ms": 27240,
+  "prob": 0.09
+ },
+ {
+  "word": "明",
+  "start_ms": 27240,
+  "end_ms": 27400,
+  "prob": 0.338
+ },
+ {
+  "word": "明",
+  "start_ms": 27400,
+  "end_ms": 27760,
+  "prob": 0.99
+ },
+ {
+  "word": "有",
+  "start_ms": 27760,
+  "end_ms": 27920,
+  "prob": 0.52
+ },
+ {
+  "word": "电",
+  "start_ms": 27920,
+  "end_ms": 28100,
+  "prob": 0.101
+ },
+ {
+  "word": "梯",
+  "start_ms": 28100,
+  "end_ms": 28380,
+  "prob": 0.996
+ },
+ {
+  "word": "不",
+  "start_ms": 28380,
+  "end_ms": 28540,
+  "prob": 0.799
+ },
+ {
+  "word": "坐",
+  "start_ms": 28540,
+  "end_ms": 28780,
+  "prob": 0.742
+ },
+ {
+  "word": "偏",
+  "start_ms": 28860,
+  "end_ms": 29240,
+  "prob": 0.994
+ },
+ {
+  "word": "要",
+  "start_ms": 29240,
+  "end_ms": 29620,
+  "prob": 0.999
+ },
+ {
+  "word": "爬",
+  "start_ms": 29620,
+  "end_ms": 29840,
+  "prob": 0.983
+ },
+ {
+  "word": "楼",
+  "start_ms": 29840,
+  "end_ms": 30120,
+  "prob": 0.999
+ },
+ {
+  "word": "梯",
+  "start_ms": 30120,
+  "end_ms": 30480,
+  "prob": 1.0
+ },
+ {
+  "word": "追",
+  "start_ms": 30480,
+  "end_ms": 30820,
+  "prob": 0.919
+ },
+ {
+  "word": "兵",
+  "start_ms": 30820,
+  "end_ms": 31080,
+  "prob": 0.63
+ },
+ {
+  "word": "都",
+  "start_ms": 31080,
+  "end_ms": 31260,
+  "prob": 0.992
+ },
+ {
+  "word": "快",
+  "start_ms": 31260,
+  "end_ms": 31420,
+  "prob": 0.997
+ },
+ {
+  "word": "到",
+  "start_ms": 31420,
+  "end_ms": 31640,
+  "prob": 0.996
+ },
+ {
+  "word": "门",
+  "start_ms": 31640,
+  "end_ms": 31920,
+  "prob": 1.0
+ },
+ {
+  "word": "口",
+  "start_ms": 31920,
+  "end_ms": 32100,
+  "prob": 0.995
+ },
+ {
+  "word": "还",
+  "start_ms": 32160,
+  "end_ms": 32300,
+  "prob": 0.997
+ },
+ {
+  "word": "要",
+  "start_ms": 32300,
+  "end_ms": 32540,
+  "prob": 0.996
+ },
+ {
+  "word": "回",
+  "start_ms": 32540,
+  "end_ms": 32700,
+  "prob": 0.997
+ },
+ {
+  "word": "头",
+  "start_ms": 32700,
+  "end_ms": 32960,
+  "prob": 1.0
+ },
+ {
+  "word": "找",
+  "start_ms": 32960,
+  "end_ms": 33120,
+  "prob": 0.992
+ },
+ {
+  "word": "钥",
+  "start_ms": 33120,
+  "end_ms": 33480,
+  "prob": 0.999
+ },
+ {
+  "word": "匙",
+  "start_ms": 33480,
+  "end_ms": 33700,
+  "prob": 1.0
+ },
+ {
+  "word": "我",
+  "start_ms": 33700,
+  "end_ms": 34180,
+  "prob": 0.982
+ },
+ {
+  "word": "暂",
+  "start_ms": 34180,
+  "end_ms": 34460,
+  "prob": 1.0
+ },
+ {
+  "word": "停",
+  "start_ms": 34460,
+  "end_ms": 34680,
+  "prob": 0.997
+ },
+ {
+  "word": "我",
+  "start_ms": 34680,
+  "end_ms": 34960,
+  "prob": 0.393
+ },
+ {
+  "word": "深",
+  "start_ms": 34960,
+  "end_ms": 35180,
+  "prob": 0.998
+ },
+ {
+  "word": "呼",
+  "start_ms": 35180,
+  "end_ms": 35400,
+  "prob": 1.0
+ },
+ {
+  "word": "吸",
+  "start_ms": 35400,
+  "end_ms": 35680,
+  "prob": 1.0
+ },
+ {
+  "word": "我",
+  "start_ms": 35680,
+  "end_ms": 36200,
+  "prob": 0.581
+ },
+ {
+  "word": "决",
+  "start_ms": 36200,
+  "end_ms": 36500,
+  "prob": 0.996
+ },
+ {
+  "word": "定",
+  "start_ms": 36500,
+  "end_ms": 36740,
+  "prob": 1.0
+ },
+ {
+  "word": "棋",
+  "start_ms": 36740,
+  "end_ms": 36940,
+  "prob": 0.642
+ },
+ {
+  "word": "局",
+  "start_ms": 36940,
+  "end_ms": 37200,
+  "prob": 0.994
+ },
+ {
+  "word": "偏",
+  "start_ms": 37300,
+  "end_ms": 37600,
+  "prob": 0.716
+ },
+ {
+  "word": "为",
+  "start_ms": 37600,
+  "end_ms": 37800,
+  "prob": 0.746
+ },
+ {
+  "word": "想",
+  "start_ms": 37800,
+  "end_ms": 38120,
+  "prob": 0.389
+ },
+ {
+  "word": "下",
+  "start_ms": 38120,
+  "end_ms": 38320,
+  "prob": 0.773
+ },
+ {
+  "word": "棋",
+  "start_ms": 38320,
+  "end_ms": 38620,
+  "prob": 0.998
+ },
+ {
+  "word": "更",
+  "start_ms": 38620,
+  "end_ms": 38740,
+  "prob": 0.967
+ },
+ {
+  "word": "离",
+  "start_ms": 38740,
+  "end_ms": 39040,
+  "prob": 0.993
+ },
+ {
+  "word": "谱",
+  "start_ms": 39040,
+  "end_ms": 39220,
+  "prob": 0.994
+ },
+ {
+  "word": "我",
+  "start_ms": 39220,
+  "end_ms": 39600,
+  "prob": 0.517
+ },
+ {
+  "word": "有",
+  "start_ms": 39600,
+  "end_ms": 39800,
+  "prob": 0.989
+ },
+ {
+  "word": "点",
+  "start_ms": 39800,
+  "end_ms": 40000,
+  "prob": 0.998
+ },
+ {
+  "word": "进",
+  "start_ms": 40000,
+  "end_ms": 40200,
+  "prob": 0.324
+ },
+ {
+  "word": "去",
+  "start_ms": 40200,
+  "end_ms": 40500,
+  "prob": 0.914
+ },
+ {
+  "word": "我",
+  "start_ms": 40500,
+  "end_ms": 40860,
+  "prob": 0.952
+ },
+ {
+  "word": "怀",
+  "start_ms": 40860,
+  "end_ms": 41140,
+  "prob": 0.998
+ },
+ {
+  "word": "疑",
+  "start_ms": 41140,
+  "end_ms": 41340,
+  "prob": 1.0
+ },
+ {
+  "word": "编",
+  "start_ms": 41340,
+  "end_ms": 41600,
+  "prob": 0.867
+ },
+ {
+  "word": "剧",
+  "start_ms": 41600,
+  "end_ms": 41980,
+  "prob": 0.986
+ },
+ {
+  "word": "是",
+  "start_ms": 41980,
+  "end_ms": 42240,
+  "prob": 0.547
+ },
+ {
+  "word": "不是",
+  "start_ms": 42240,
+  "end_ms": 42560,
+  "prob": 0.989
+ },
+ {
+  "word": "把",
+  "start_ms": 42560,
+  "end_ms": 43000,
+  "prob": 0.948
+ },
+ {
+  "word": "逻",
+  "start_ms": 43000,
+  "end_ms": 43280,
+  "prob": 0.998
+ },
+ {
+  "word": "辑",
+  "start_ms": 43280,
+  "end_ms": 43340,
+  "prob": 1.0
+ },
+ {
+  "word": "落",
+  "start_ms": 43340,
+  "end_ms": 43640,
+  "prob": 0.843
+ },
+ {
+  "word": "在",
+  "start_ms": 43640,
+  "end_ms": 43800,
+  "prob": 0.998
+ },
+ {
+  "word": "家",
+  "start_ms": 43800,
+  "end_ms": 44020,
+  "prob": 0.63
+ },
+ {
+  "word": "里",
+  "start_ms": 44020,
+  "end_ms": 44140,
+  "prob": 0.789
+ },
+ {
+  "word": "又",
+  "start_ms": 44140,
+  "end_ms": 44280,
+  "prob": 0.733
+ },
+ {
+  "word": "怀",
+  "start_ms": 44280,
+  "end_ms": 44520,
+  "prob": 0.997
+ },
+ {
+  "word": "疑",
+  "start_ms": 44520,
+  "end_ms": 44680,
+  "prob": 1.0
+ },
+ {
+  "word": "自己",
+  "start_ms": 44680,
+  "end_ms": 44940,
+  "prob": 0.982
+ },
+ {
+  "word": "怎么",
+  "start_ms": 44940,
+  "end_ms": 45360,
+  "prob": 0.863
+ },
+ {
+  "word": "还",
+  "start_ms": 45360,
+  "end_ms": 45660,
+  "prob": 0.987
+ },
+ {
+  "word": "在",
+  "start_ms": 45660,
+  "end_ms": 45980,
+  "prob": 0.996
+ },
+ {
+  "word": "替",
+  "start_ms": 45980,
+  "end_ms": 46200,
+  "prob": 0.751
+ },
+ {
+  "word": "他",
+  "start_ms": 46200,
+  "end_ms": 46360,
+  "prob": 0.66
+ },
+ {
+  "word": "查",
+  "start_ms": 46360,
+  "end_ms": 46600,
+  "prob": 0.448
+ },
+ {
+  "word": "理",
+  "start_ms": 46600,
+  "end_ms": 46840,
+  "prob": 0.981
+ },
+ {
+  "word": "又",
+  "start_ms": 46840,
+  "end_ms": 47000,
+  "prob": 0.843
+ },
+ {
+  "word": "分",
+  "start_ms": 47000,
+  "end_ms": 47160,
+  "prob": 0.999
+ },
+ {
+  "word": "析",
+  "start_ms": 47160,
+  "end_ms": 47560,
+  "prob": 1.0
+ },
+ {
+  "word": "变",
+  "start_ms": 47560,
+  "end_ms": 48320,
+  "prob": 0.825
+ },
+ {
+  "word": "得",
+  "start_ms": 48320,
+  "end_ms": 48480,
+  "prob": 0.234
+ },
+ {
+  "word": "变",
+  "start_ms": 48480,
+  "end_ms": 48800,
+  "prob": 0.997
+ },
+ {
+  "word": "变",
+  "start_ms": 48840,
+  "end_ms": 49120,
+  "prob": 1.0
+ },
+ {
+  "word": "得",
+  "start_ms": 49120,
+  "end_ms": 49260,
+  "prob": 0.854
+ },
+ {
+  "word": "我",
+  "start_ms": 49260,
+  "end_ms": 49460,
+  "prob": 0.942
+ },
+ {
+  "word": "情",
+  "start_ms": 49460,
+  "end_ms": 49720,
+  "prob": 0.874
+ },
+ {
+  "word": "绪",
+  "start_ms": 49720,
+  "end_ms": 50180,
+  "prob": 0.96
+ },
+ {
+  "word": "有",
+  "start_ms": 50180,
+  "end_ms": 50360,
+  "prob": 0.557
+ },
+ {
+  "word": "点",
+  "start_ms": 50360,
+  "end_ms": 50520,
+  "prob": 0.986
+ },
+ {
+  "word": "开",
+  "start_ms": 50520,
+  "end_ms": 50860,
+  "prob": 0.968
+ },
+ {
+  "word": "变",
+  "start_ms": 50860,
+  "end_ms": 51520,
+  "prob": 0.885
+ },
+ {
+  "word": "得",
+  "start_ms": 51520,
+  "end_ms": 51800,
+  "prob": 0.782
+ },
+ {
+  "word": "怀",
+  "start_ms": 51800,
+  "end_ms": 52060,
+  "prob": 0.687
+ },
+ {
+  "word": "疑",
+  "start_ms": 52060,
+  "end_ms": 52300,
+  "prob": 1.0
+ },
+ {
+  "word": "你",
+  "start_ms": 52300,
+  "end_ms": 52500,
+  "prob": 0.997
+ },
+ {
+  "word": "也",
+  "start_ms": 52580,
+  "end_ms": 52860,
+  "prob": 0.984
+ },
+ {
+  "word": "怀",
+  "start_ms": 52860,
+  "end_ms": 53180,
+  "prob": 0.999
+ },
+ {
+  "word": "疑",
+  "start_ms": 53180,
+  "end_ms": 53500,
+  "prob": 0.999
+ },
+ {
+  "word": "我",
+  "start_ms": 53500,
+  "end_ms": 53680,
+  "prob": 0.991
+ },
+ {
+  "word": "脑",
+  "start_ms": 53680,
+  "end_ms": 53960,
+  "prob": 0.948
+ },
+ {
+  "word": "袋",
+  "start_ms": 53960,
+  "end_ms": 54160,
+  "prob": 1.0
+ },
+ {
+  "word": "有",
+  "start_ms": 54160,
+  "end_ms": 54400,
+  "prob": 0.655
+ },
+ {
+  "word": "爱",
+  "start_ms": 54400,
+  "end_ms": 54580,
+  "prob": 0.896
+ },
+ {
+  "word": "有",
+  "start_ms": 54580,
+  "end_ms": 54760,
+  "prob": 0.793
+ },
+ {
+  "word": "恨",
+  "start_ms": 54760,
+  "end_ms": 55020,
+  "prob": 0.982
+ },
+ {
+  "word": "记",
+  "start_ms": 55080,
+  "end_ms": 55220,
+  "prob": 0.387
+ },
+ {
+  "word": "得",
+  "start_ms": 55220,
+  "end_ms": 55340,
+  "prob": 0.999
+ },
+ {
+  "word": "把",
+  "start_ms": 55340,
+  "end_ms": 55540,
+  "prob": 0.874
+ },
+ {
+  "word": "腰",
+  "start_ms": 55540,
+  "end_ms": 55800,
+  "prob": 0.703
+ },
+ {
+  "word": "捧",
+  "start_ms": 55800,
+  "end_ms": 56020,
+  "prob": 0.623
+ },
+ {
+  "word": "起",
+  "start_ms": 56020,
+  "end_ms": 56220,
+  "prob": 0.965
+ },
+ {
+  "word": "摔",
+  "start_ms": 56220,
+  "end_ms": 56500,
+  "prob": 0.937
+ },
+ {
+  "word": "因为",
+  "start_ms": 57400,
+  "end_ms": 57880,
+  "prob": 0.114
+ },
+ {
+  "word": "我很",
+  "start_ms": 57880,
+  "end_ms": 58360,
+  "prob": 0.955
+ },
+ {
+  "word": "闲",
+  "start_ms": 58360,
+  "end_ms": 58820,
+  "prob": 0.911
+ },
+ {
+  "word": "今",
+  "start_ms": 58920,
+  "end_ms": 59140,
+  "prob": 0.972
+ },
+ {
+  "word": "晚",
+  "start_ms": 59140,
+  "end_ms": 59360,
+  "prob": 1.0
+ },
+ {
+  "word": "还",
+  "start_ms": 59360,
+  "end_ms": 59580,
+  "prob": 0.967
+ },
+ {
+  "word": "得",
+  "start_ms": 59580,
+  "end_ms": 59820,
+  "prob": 0.995
+ },
+ {
+  "word": "找",
+  "start_ms": 59820,
+  "end_ms": 60060,
+  "prob": 0.969
+ },
+ {
+  "word": "点",
+  "start_ms": 60060,
+  "end_ms": 60220,
+  "prob": 0.998
+ },
+ {
+  "word": "东",
+  "start_ms": 60220,
+  "end_ms": 60440,
+  "prob": 0.998
+ },
+ {
+  "word": "西",
+  "start_ms": 60440,
+  "end_ms": 60560,
+  "prob": 1.0
+ },
+ {
+  "word": "看",
+  "start_ms": 60560,
+  "end_ms": 60900,
+  "prob": 0.983
+ },
+ {
+  "word": "别",
+  "start_ms": 61480,
+  "end_ms": 61720,
+  "prob": 0.938
+ },
+ {
+  "word": "闹",
+  "start_ms": 61720,
+  "end_ms": 61900,
+  "prob": 0.872
+ },
+ {
+  "word": "别",
+  "start_ms": 61900,
+  "end_ms": 62100,
+  "prob": 0.516
+ },
+ {
+  "word": "闹",
+  "start_ms": 62100,
+  "end_ms": 62540,
+  "prob": 0.916
+ },
+ {
+  "word": "别",
+  "start_ms": 62540,
+  "end_ms": 62540,
+  "prob": 0.507
+ },
+ {
+  "word": "闹",
+  "start_ms": 62540,
+  "end_ms": 62760,
+  "prob": 0.998
+ },
+ {
+  "word": "我",
+  "start_ms": 62760,
+  "end_ms": 62940,
+  "prob": 0.7
+ },
+ {
+  "word": "拍",
+  "start_ms": 62940,
+  "end_ms": 63240,
+  "prob": 0.824
+ },
+ {
+  "word": "左右",
+  "start_ms": 63380,
+  "end_ms": 63640,
+  "prob": 0.208
+ },
+ {
+  "word": "发",
+  "start_ms": 63640,
+  "end_ms": 63940,
+  "prob": 0.982
+ },
+ {
+  "word": "呆",
+  "start_ms": 63940,
+  "end_ms": 64380,
+  "prob": 0.997
+ },
+ {
+  "word": "明",
+  "start_ms": 64380,
+  "end_ms": 64860,
+  "prob": 0.849
+ },
+ {
+  "word": "知",
+  "start_ms": 64860,
+  "end_ms": 65160,
+  "prob": 0.973
+ },
+ {
+  "word": "下一",
+  "start_ms": 65160,
+  "end_ms": 65540,
+  "prob": 0.991
+ },
+ {
+  "word": "集",
+  "start_ms": 65540,
+  "end_ms": 65900,
+  "prob": 0.732
+ },
+ {
+  "word": "大概",
+  "start_ms": 65900,
+  "end_ms": 66380,
+  "prob": 0.597
+ },
+ {
+  "word": "还",
+  "start_ms": 66380,
+  "end_ms": 66660,
+  "prob": 0.977
+ },
+ {
+  "word": "要",
+  "start_ms": 66660,
+  "end_ms": 66980,
+  "prob": 0.995
+ },
+ {
+  "word": "呼",
+  "start_ms": 66980,
+  "end_ms": 67120,
+  "prob": 0.406
+ },
+ {
+  "word": "来",
+  "start_ms": 67120,
+  "end_ms": 67400,
+  "prob": 0.972
+ },
+ {
+  "word": "我",
+  "start_ms": 67400,
+  "end_ms": 67740,
+  "prob": 0.962
+ },
+ {
+  "word": "最",
+  "start_ms": 67740,
+  "end_ms": 67960,
+  "prob": 0.885
+ },
+ {
+  "word": "想",
+  "start_ms": 67960,
+  "end_ms": 68160,
+  "prob": 0.942
+ },
+ {
+  "word": "说",
+  "start_ms": 68160,
+  "end_ms": 68360,
+  "prob": 0.995
+ },
+ {
+  "word": "再见",
+  "start_ms": 68360,
+  "end_ms": 69120,
+  "prob": 0.906
+ },
+ {
+  "word": "手",
+  "start_ms": 69400,
+  "end_ms": 69640,
+  "prob": 0.848
+ },
+ {
+  "word": "指",
+  "start_ms": 69640,
+  "end_ms": 69720,
+  "prob": 0.896
+ },
+ {
+  "word": "传",
+  "start_ms": 69720,
+  "end_ms": 69920,
+  "prob": 0.82
+ },
+ {
+  "word": "逝",
+  "start_ms": 69920,
+  "end_ms": 70040,
+  "prob": 0.517
+ },
+ {
+  "word": "的",
+  "start_ms": 70040,
+  "end_ms": 70320,
+  "prob": 0.519
+ },
+ {
+  "word": "很",
+  "start_ms": 70320,
+  "end_ms": 70500,
+  "prob": 0.995
+ },
+ {
+  "word": "快",
+  "start_ms": 70500,
+  "end_ms": 70760,
+  "prob": 0.999
+ },
+ {
+  "word": "来",
+  "start_ms": 70760,
+  "end_ms": 71280,
+  "prob": 0.855
+ },
+ {
+  "word": "来",
+  "start_ms": 71280,
+  "end_ms": 71440,
+  "prob": 0.073
+ },
+ {
+  "word": "都",
+  "start_ms": 71440,
+  "end_ms": 71540,
+  "prob": 0.978
+ },
+ {
+  "word": "来了",
+  "start_ms": 71540,
+  "end_ms": 71900,
+  "prob": 0.984
+ },
+ {
+  "word": "至",
+  "start_ms": 72060,
+  "end_ms": 72300,
+  "prob": 0.698
+ },
+ {
+  "word": "少",
+  "start_ms": 72300,
+  "end_ms": 72460,
+  "prob": 1.0
+ },
+ {
+  "word": "把",
+  "start_ms": 72460,
+  "end_ms": 72580,
+  "prob": 0.992
+ },
+ {
+  "word": "这",
+  "start_ms": 72580,
+  "end_ms": 72980,
+  "prob": 0.826
+ },
+ {
+  "word": "段",
+  "start_ms": 72980,
+  "end_ms": 73200,
+  "prob": 0.999
+ },
+ {
+  "word": "时间",
+  "start_ms": 73200,
+  "end_ms": 73560,
+  "prob": 0.993
+ },
+ {
+  "word": "消",
+  "start_ms": 73560,
+  "end_ms": 73840,
+  "prob": 0.894
+ },
+ {
+  "word": "磨",
+  "start_ms": 73840,
+  "end_ms": 74080,
+  "prob": 0.987
+ },
+ {
+  "word": "完",
+  "start_ms": 74080,
+  "end_ms": 74280,
+  "prob": 0.987
+ },
+ {
+  "word": "再",
+  "start_ms": 74280,
+  "end_ms": 74460,
+  "prob": 0.959
+ },
+ {
+  "word": "拜拜",
+  "start_ms": 74460,
+  "end_ms": 74960,
+  "prob": 0.82
+ },
+ {
+  "word": "说",
+  "start_ms": 76580,
+  "end_ms": 77060,
+  "prob": 0.958
+ },
+ {
+  "word": "好",
+  "start_ms": 77060,
+  "end_ms": 77420,
+  "prob": 0.31
+ },
+ {
+  "word": "说",
+  "start_ms": 77500,
+  "end_ms": 77820,
+  "prob": 0.999
+ },
+ {
+  "word": "好的",
+  "start_ms": 77820,
+  "end_ms": 78160,
+  "prob": 0.978
+ },
+ {
+  "word": "生",
+  "start_ms": 78160,
+  "end_ms": 78400,
+  "prob": 0.892
+ },
+ {
+  "word": "死",
+  "start_ms": 78400,
+  "end_ms": 78640,
+  "prob": 1.0
+ },
+ {
+  "word": "搭",
+  "start_ms": 78640,
+  "end_ms": 78900,
+  "prob": 0.854
+ },
+ {
+  "word": "档",
+  "start_ms": 78900,
+  "end_ms": 79160,
+  "prob": 0.994
+ },
+ {
+  "word": "结",
+  "start_ms": 79160,
+  "end_ms": 79480,
+  "prob": 0.741
+ },
+ {
+  "word": "局",
+  "start_ms": 79480,
+  "end_ms": 79760,
+  "prob": 1.0
+ },
+ {
+  "word": "前",
+  "start_ms": 79760,
+  "end_ms": 79880,
+  "prob": 0.697
+ },
+ {
+  "word": "写",
+  "start_ms": 79880,
+  "end_ms": 80100,
+  "prob": 0.758
+ },
+ {
+  "word": "进",
+  "start_ms": 80100,
+  "end_ms": 80320,
+  "prob": 0.821
+ },
+ {
+  "word": "墓",
+  "start_ms": 80320,
+  "end_ms": 80600,
+  "prob": 0.631
+ },
+ {
+  "word": "地",
+  "start_ms": 80600,
+  "end_ms": 80820,
+  "prob": 0.984
+ },
+ {
+  "word": "两",
+  "start_ms": 80820,
+  "end_ms": 81140,
+  "prob": 0.363
+ },
+ {
+  "word": "人",
+  "start_ms": 81140,
+  "end_ms": 81280,
+  "prob": 0.999
+ },
+ {
+  "word": "刚",
+  "start_ms": 81280,
+  "end_ms": 81380,
+  "prob": 0.983
+ },
+ {
+  "word": "约",
+  "start_ms": 81380,
+  "end_ms": 81640,
+  "prob": 1.0
+ },
+ {
+  "word": "好",
+  "start_ms": 81640,
+  "end_ms": 81800,
+  "prob": 0.996
+ },
+ {
+  "word": "明",
+  "start_ms": 81800,
+  "end_ms": 82000,
+  "prob": 0.54
+ },
+ {
+  "word": "天",
+  "start_ms": 82000,
+  "end_ms": 82240,
+  "prob": 1.0
+ },
+ {
+  "word": "见",
+  "start_ms": 82240,
+  "end_ms": 82460,
+  "prob": 0.939
+ },
+ {
+  "word": "镜",
+  "start_ms": 82460,
+  "end_ms": 82700,
+  "prob": 0.901
+ },
+ {
+  "word": "头",
+  "start_ms": 82700,
+  "end_ms": 82920,
+  "prob": 1.0
+ },
+ {
+  "word": "就",
+  "start_ms": 82920,
+  "end_ms": 83080,
+  "prob": 0.953
+ },
+ {
+  "word": "转",
+  "start_ms": 83080,
+  "end_ms": 83340,
+  "prob": 0.98
+ },
+ {
+  "word": "黑",
+  "start_ms": 83340,
+  "end_ms": 83460,
+  "prob": 0.985
+ },
+ {
+  "word": "白",
+  "start_ms": 83460,
+  "end_ms": 83720,
+  "prob": 0.998
+ },
+ {
+  "word": "几",
+  "start_ms": 83720,
+  "end_ms": 83960,
+  "prob": 0.786
+ },
+ {
+  "word": "厘",
+  "start_ms": 83960,
+  "end_ms": 84240,
+  "prob": 0.638
+ },
+ {
+  "word": "证",
+  "start_ms": 84240,
+  "end_ms": 84580,
+  "prob": 0.782
+ },
+ {
+  "word": "据",
+  "start_ms": 84580,
+  "end_ms": 84800,
+  "prob": 1.0
+ },
+ {
+  "word": "就",
+  "start_ms": 84800,
+  "end_ms": 84940,
+  "prob": 0.562
+ },
+ {
+  "word": "在",
+  "start_ms": 84940,
+  "end_ms": 85000,
+  "prob": 0.996
+ },
+ {
+  "word": "桌",
+  "start_ms": 85000,
+  "end_ms": 85200,
+  "prob": 1.0
+ },
+ {
+  "word": "上",
+  "start_ms": 85200,
+  "end_ms": 85420,
+  "prob": 0.998
+ },
+ {
+  "word": "摆",
+  "start_ms": 85420,
+  "end_ms": 85640,
+  "prob": 0.969
+ },
+ {
+  "word": "主",
+  "start_ms": 85640,
+  "end_ms": 85960,
+  "prob": 0.254
+ },
+ {
+  "word": "角",
+  "start_ms": 85960,
+  "end_ms": 86200,
+  "prob": 0.985
+ },
+ {
+  "word": "偏",
+  "start_ms": 86200,
+  "end_ms": 86460,
+  "prob": 0.924
+ },
+ {
+  "word": "偏",
+  "start_ms": 86460,
+  "end_ms": 86680,
+  "prob": 1.0
+ },
+ {
+  "word": "看",
+  "start_ms": 86680,
+  "end_ms": 86900,
+  "prob": 0.991
+ },
+ {
+  "word": "不",
+  "start_ms": 86900,
+  "end_ms": 87100,
+  "prob": 0.999
+ },
+ {
+  "word": "见",
+  "start_ms": 87100,
+  "end_ms": 87520,
+  "prob": 1.0
+ },
+ {
+  "word": "等",
+  "start_ms": 87520,
+  "end_ms": 88080,
+  "prob": 0.993
+ },
+ {
+  "word": "到",
+  "start_ms": 88080,
+  "end_ms": 88320,
+  "prob": 0.99
+ },
+ {
+  "word": "坏",
+  "start_ms": 88320,
+  "end_ms": 88560,
+  "prob": 0.994
+ },
+ {
+  "word": "人",
+  "start_ms": 88560,
+  "end_ms": 88740,
+  "prob": 0.998
+ },
+ {
+  "word": "开",
+  "start_ms": 88740,
+  "end_ms": 88940,
+  "prob": 0.997
+ },
+ {
+  "word": "车",
+  "start_ms": 88940,
+  "end_ms": 89180,
+  "prob": 0.747
+ },
+ {
+  "word": "走了",
+  "start_ms": 89180,
+  "end_ms": 89440,
+  "prob": 0.935
+ },
+ {
+  "word": "才",
+  "start_ms": 89440,
+  "end_ms": 89640,
+  "prob": 0.835
+ },
+ {
+  "word": "想",
+  "start_ms": 89640,
+  "end_ms": 89780,
+  "prob": 0.99
+ },
+ {
+  "word": "起",
+  "start_ms": 89780,
+  "end_ms": 89980,
+  "prob": 0.989
+ },
+ {
+  "word": "搜",
+  "start_ms": 89980,
+  "end_ms": 90220,
+  "prob": 0.93
+ },
+ {
+  "word": "查",
+  "start_ms": 90220,
+  "end_ms": 90320,
+  "prob": 1.0
+ },
+ {
+  "word": "一",
+  "start_ms": 90320,
+  "end_ms": 90640,
+  "prob": 0.938
+ },
+ {
+  "word": "遍",
+  "start_ms": 90640,
+  "end_ms": 90940,
+  "prob": 1.0
+ },
+ {
+  "word": "手",
+  "start_ms": 90940,
+  "end_ms": 91180,
+  "prob": 0.986
+ },
+ {
+  "word": "机",
+  "start_ms": 91180,
+  "end_ms": 91320,
+  "prob": 0.998
+ },
+ {
+  "word": "明",
+  "start_ms": 91320,
+  "end_ms": 91460,
+  "prob": 0.98
+ },
+ {
+  "word": "明",
+  "start_ms": 91460,
+  "end_ms": 91700,
+  "prob": 0.999
+ },
+ {
+  "word": "有",
+  "start_ms": 91700,
+  "end_ms": 91880,
+  "prob": 0.997
+ },
+ {
+  "word": "信",
+  "start_ms": 91880,
+  "end_ms": 92220,
+  "prob": 0.987
+ },
+ {
+  "word": "号",
+  "start_ms": 92220,
+  "end_ms": 92600,
+  "prob": 0.999
+ },
+ {
+  "word": "评",
+  "start_ms": 92600,
+  "end_ms": 92900,
+  "prob": 0.798
+ },
+ {
+  "word": "价",
+  "start_ms": 92900,
+  "end_ms": 93000,
+  "prob": 0.996
+ },
+ {
+  "word": "个",
+  "start_ms": 93000,
+  "end_ms": 93100,
+  "prob": 0.715
+ },
+ {
+  "word": "空",
+  "start_ms": 93100,
+  "end_ms": 93300,
+  "prob": 0.962
+ },
+ {
+  "word": "汉",
+  "start_ms": 93300,
+  "end_ms": 93540,
+  "prob": 0.663
+ },
+ {
+  "word": "名",
+  "start_ms": 93540,
+  "end_ms": 93860,
+  "prob": 0.975
+ },
+ {
+  "word": "字",
+  "start_ms": 93860,
+  "end_ms": 94280,
+  "prob": 0.996
+ },
+ {
+  "word": "门",
+  "start_ms": 94280,
+  "end_ms": 94560,
+  "prob": 0.783
+ },
+ {
+  "word": "锁",
+  "start_ms": 94560,
+  "end_ms": 94680,
+  "prob": 0.982
+ },
+ {
+  "word": "就",
+  "start_ms": 94680,
+  "end_ms": 94800,
+  "prob": 0.991
+ },
+ {
+  "word": "在",
+  "start_ms": 94800,
+  "end_ms": 94980,
+  "prob": 0.999
+ },
+ {
+  "word": "手",
+  "start_ms": 94980,
+  "end_ms": 95180,
+  "prob": 0.992
+ },
+ {
+  "word": "边",
+  "start_ms": 95180,
+  "end_ms": 95560,
+  "prob": 0.985
+ },
+ {
+  "word": "上",
+  "start_ms": 95560,
+  "end_ms": 95920,
+  "prob": 0.98
+ },
+ {
+  "word": "他",
+  "start_ms": 95920,
+  "end_ms": 96320,
+  "prob": 0.792
+ },
+ {
+  "word": "偏",
+  "start_ms": 96320,
+  "end_ms": 96520,
+  "prob": 0.974
+ },
+ {
+  "word": "要",
+  "start_ms": 96520,
+  "end_ms": 96740,
+  "prob": 1.0
+ },
+ {
+  "word": "装",
+  "start_ms": 96740,
+  "end_ms": 96940,
+  "prob": 0.829
+ },
+ {
+  "word": "到",
+  "start_ms": 96940,
+  "end_ms": 97120,
+  "prob": 0.734
+ },
+ {
+  "word": "没",
+  "start_ms": 97120,
+  "end_ms": 97320,
+  "prob": 1.0
+ },
+ {
+  "word": "力",
+  "start_ms": 97320,
+  "end_ms": 97540,
+  "prob": 0.995
+ },
+ {
+  "word": "气",
+  "start_ms": 97540,
+  "end_ms": 97740,
+  "prob": 1.0
+ },
+ {
+  "word": "我",
+  "start_ms": 97740,
+  "end_ms": 97920,
+  "prob": 0.995
+ },
+ {
+  "word": "打",
+  "start_ms": 97920,
+  "end_ms": 98120,
+  "prob": 0.996
+ },
+ {
+  "word": "开",
+  "start_ms": 98120,
+  "end_ms": 98380,
+  "prob": 1.0
+ },
+ {
+  "word": "评",
+  "start_ms": 98380,
+  "end_ms": 98660,
+  "prob": 0.998
+ },
+ {
+  "word": "论",
+  "start_ms": 98660,
+  "end_ms": 99020,
+  "prob": 1.0
+ },
+ {
+  "word": "区",
+  "start_ms": 99020,
+  "end_ms": 99260,
+  "prob": 0.999
+ },
+ {
+  "word": "大家",
+  "start_ms": 99260,
+  "end_ms": 99640,
+  "prob": 0.883
+ },
+ {
+  "word": "一起",
+  "start_ms": 99640,
+  "end_ms": 99940,
+  "prob": 0.996
+ },
+ {
+  "word": "推",
+  "start_ms": 99940,
+  "end_ms": 100640,
+  "prob": 0.978
+ },
+ {
+  "word": "理",
+  "start_ms": 100640,
+  "end_ms": 100940,
+  "prob": 0.963
+ },
+ {
+  "word": "推",
+  "start_ms": 100940,
+  "end_ms": 101260,
+  "prob": 0.96
+ },
+ {
+  "word": "到",
+  "start_ms": 101260,
+  "end_ms": 101360,
+  "prob": 0.988
+ },
+ {
+  "word": "最",
+  "start_ms": 101360,
+  "end_ms": 101500,
+  "prob": 0.999
+ },
+ {
+  "word": "后",
+  "start_ms": 101500,
+  "end_ms": 101760,
+  "prob": 1.0
+ },
+ {
+  "word": "才",
+  "start_ms": 101760,
+  "end_ms": 101900,
+  "prob": 0.961
+ },
+ {
+  "word": "发",
+  "start_ms": 101900,
+  "end_ms": 102100,
+  "prob": 1.0
+ },
+ {
+  "word": "现",
+  "start_ms": 102100,
+  "end_ms": 102400,
+  "prob": 1.0
+ },
+ {
+  "word": "编",
+  "start_ms": 102400,
+  "end_ms": 102600,
+  "prob": 0.888
+ },
+ {
+  "word": "剧",
+  "start_ms": 102600,
+  "end_ms": 102680,
+  "prob": 0.988
+ },
+ {
+  "word": "根",
+  "start_ms": 102680,
+  "end_ms": 102800,
+  "prob": 0.996
+ },
+ {
+  "word": "本",
+  "start_ms": 102800,
+  "end_ms": 103000,
+  "prob": 1.0
+ },
+ {
+  "word": "没",
+  "start_ms": 103000,
+  "end_ms": 103200,
+  "prob": 0.993
+ },
+ {
+  "word": "看",
+  "start_ms": 103200,
+  "end_ms": 103420,
+  "prob": 0.994
+ },
+ {
+  "word": "前",
+  "start_ms": 103420,
+  "end_ms": 103580,
+  "prob": 0.8
+ },
+ {
+  "word": "情",
+  "start_ms": 103580,
+  "end_ms": 103840,
+  "prob": 0.745
+ },
+ {
+  "word": "题",
+  "start_ms": 103840,
+  "end_ms": 104060,
+  "prob": 0.692
+ },
+ {
+  "word": "啊",
+  "start_ms": 104060,
+  "end_ms": 104320,
+  "prob": 0.548
+ },
+ {
+  "word": "我",
+  "start_ms": 104320,
+  "end_ms": 104640,
+  "prob": 0.982
+ },
+ {
+  "word": "怀",
+  "start_ms": 104640,
+  "end_ms": 104940,
+  "prob": 0.996
+ },
+ {
+  "word": "疑",
+  "start_ms": 104940,
+  "end_ms": 105120,
+  "prob": 1.0
+ },
+ {
+  "word": "编",
+  "start_ms": 105120,
+  "end_ms": 105400,
+  "prob": 0.998
+ },
+ {
+  "word": "剧",
+  "start_ms": 105400,
+  "end_ms": 105760,
+  "prob": 0.995
+ },
+ {
+  "word": "是不是",
+  "start_ms": 105760,
+  "end_ms": 106200,
+  "prob": 0.957
+ },
+ {
+  "word": "把",
+  "start_ms": 106200,
+  "end_ms": 106780,
+  "prob": 0.982
+ },
+ {
+  "word": "逻",
+  "start_ms": 106780,
+  "end_ms": 107040,
+  "prob": 0.995
+ },
+ {
+  "word": "辑",
+  "start_ms": 107040,
+  "end_ms": 107140,
+  "prob": 1.0
+ },
+ {
+  "word": "落",
+  "start_ms": 107140,
+  "end_ms": 107420,
+  "prob": 0.736
+ },
+ {
+  "word": "在",
+  "start_ms": 107420,
+  "end_ms": 107560,
+  "prob": 0.999
+ },
+ {
+  "word": "家",
+  "start_ms": 107560,
+  "end_ms": 107840,
+  "prob": 0.689
+ },
+ {
+  "word": "里",
+  "start_ms": 107840,
+  "end_ms": 107920,
+  "prob": 0.979
+ },
+ {
+  "word": "我",
+  "start_ms": 107920,
+  "end_ms": 108020,
+  "prob": 0.874
+ },
+ {
+  "word": "怀",
+  "start_ms": 108020,
+  "end_ms": 108340,
+  "prob": 0.999
+ },
+ {
+  "word": "疑",
+  "start_ms": 108340,
+  "end_ms": 108500,
+  "prob": 0.999
+ },
+ {
+  "word": "自己",
+  "start_ms": 108500,
+  "end_ms": 108760,
+  "prob": 0.998
+ },
+ {
+  "word": "怎么",
+  "start_ms": 108760,
+  "end_ms": 109120,
+  "prob": 0.991
+ },
+ {
+  "word": "还",
+  "start_ms": 109120,
+  "end_ms": 109440,
+  "prob": 0.992
+ },
+ {
+  "word": "提",
+  "start_ms": 109440,
+  "end_ms": 109740,
+  "prob": 0.881
+ },
+ {
+  "word": "着",
+  "start_ms": 109740,
+  "end_ms": 109900,
+  "prob": 0.845
+ },
+ {
+  "word": "反",
+  "start_ms": 109900,
+  "end_ms": 110120,
+  "prob": 0.64
+ },
+ {
+  "word": "转",
+  "start_ms": 110120,
+  "end_ms": 110360,
+  "prob": 0.828
+ },
+ {
+  "word": "故",
+  "start_ms": 110360,
+  "end_ms": 110560,
+  "prob": 0.333
+ },
+ {
+  "word": "障",
+  "start_ms": 110560,
+  "end_ms": 110800,
+  "prob": 0.986
+ },
+ {
+  "word": "着",
+  "start_ms": 110800,
+  "end_ms": 110960,
+  "prob": 0.668
+ },
+ {
+  "word": "迷",
+  "start_ms": 110960,
+  "end_ms": 111280,
+  "prob": 0.926
+ },
+ {
+  "word": "编",
+  "start_ms": 111280,
+  "end_ms": 112100,
+  "prob": 0.545
+ },
+ {
+  "word": "啊",
+  "start_ms": 112100,
+  "end_ms": 112280,
+  "prob": 0.446
+ },
+ {
+  "word": "编",
+  "start_ms": 112280,
+  "end_ms": 112580,
+  "prob": 0.975
+ },
+ {
+  "word": "编",
+  "start_ms": 112580,
+  "end_ms": 112860,
+  "prob": 0.976
+ },
+ {
+  "word": "到",
+  "start_ms": 112860,
+  "end_ms": 113020,
+  "prob": 0.109
+ },
+ {
+  "word": "我",
+  "start_ms": 113020,
+  "end_ms": 113260,
+  "prob": 0.978
+ },
+ {
+  "word": "齐",
+  "start_ms": 113260,
+  "end_ms": 113540,
+  "prob": 0.64
+ },
+ {
+  "word": "一",
+  "start_ms": 113540,
+  "end_ms": 113640,
+  "prob": 0.267
+ },
+ {
+  "word": "句",
+  "start_ms": 113640,
+  "end_ms": 113900,
+  "prob": 0.572
+ },
+ {
+  "word": "又",
+  "start_ms": 113900,
+  "end_ms": 114100,
+  "prob": 0.932
+ },
+ {
+  "word": "点",
+  "start_ms": 114100,
+  "end_ms": 114320,
+  "prob": 0.521
+ },
+ {
+  "word": "开",
+  "start_ms": 114320,
+  "end_ms": 114640,
+  "prob": 1.0
+ },
+ {
+  "word": "电",
+  "start_ms": 114640,
+  "end_ms": 115200,
+  "prob": 0.073
+ },
+ {
+  "word": "动",
+  "start_ms": 115200,
+  "end_ms": 115580,
+  "prob": 0.916
+ },
+ {
+  "word": "怀",
+  "start_ms": 115580,
+  "end_ms": 115860,
+  "prob": 0.889
+ },
+ {
+  "word": "疑",
+  "start_ms": 115860,
+  "end_ms": 116040,
+  "prob": 0.998
+ },
+ {
+  "word": "你",
+  "start_ms": 116040,
+  "end_ms": 116240,
+  "prob": 0.976
+ },
+ {
+  "word": "也",
+  "start_ms": 116240,
+  "end_ms": 116620,
+  "prob": 0.826
+ },
+ {
+  "word": "怀",
+  "start_ms": 116620,
+  "end_ms": 116920,
+  "prob": 0.996
+ },
+ {
+  "word": "疑",
+  "start_ms": 116920,
+  "end_ms": 117280,
+  "prob": 0.999
+ },
+ {
+  "word": "我",
+  "start_ms": 117280,
+  "end_ms": 117480,
+  "prob": 0.988
+ },
+ {
+  "word": "脑",
+  "start_ms": 117480,
+  "end_ms": 117720,
+  "prob": 0.985
+ },
+ {
+  "word": "袋",
+  "start_ms": 117720,
+  "end_ms": 117960,
+  "prob": 1.0
+ },
+ {
+  "word": "又",
+  "start_ms": 117960,
+  "end_ms": 118100,
+  "prob": 0.532
+ },
+ {
+  "word": "矮",
+  "start_ms": 118100,
+  "end_ms": 118360,
+  "prob": 0.747
+ },
+ {
+  "word": "又",
+  "start_ms": 118360,
+  "end_ms": 118540,
+  "prob": 0.994
+ },
+ {
+  "word": "很",
+  "start_ms": 118540,
+  "end_ms": 118760,
+  "prob": 0.589
+ },
+ {
+  "word": "气",
+  "start_ms": 118760,
+  "end_ms": 118960,
+  "prob": 0.656
+ },
+ {
+  "word": "的",
+  "start_ms": 118960,
+  "end_ms": 119200,
+  "prob": 0.607
+ },
+ {
+  "word": "吧",
+  "start_ms": 119200,
+  "end_ms": 119340,
+  "prob": 0.148
+ },
+ {
+  "word": "要",
+  "start_ms": 119340,
+  "end_ms": 119640,
+  "prob": 0.618
+ },
+ {
+  "word": "空",
+  "start_ms": 119640,
+  "end_ms": 119740,
+  "prob": 0.867
+ },
+ {
+  "word": "气",
+  "start_ms": 119740,
+  "end_ms": 120020,
+  "prob": 1.0
+ },
+ {
+  "word": "甩",
+  "start_ms": 120020,
+  "end_ms": 120260,
+  "prob": 0.834
+ },
+ {
+  "word": "没",
+  "start_ms": 120400,
+  "end_ms": 120560,
+  "prob": 0.762
+ },
+ {
+  "word": "舍",
+  "start_ms": 120560,
+  "end_ms": 120880,
+  "prob": 0.999
+ },
+ {
+  "word": "得",
+  "start_ms": 120880,
+  "end_ms": 121060,
+  "prob": 0.985
+ },
+ {
+  "word": "拽",
+  "start_ms": 121060,
+  "end_ms": 121340,
+  "prob": 0.857
+ },
+ {
+  "word": "因为",
+  "start_ms": 121340,
+  "end_ms": 121800,
+  "prob": 0.992
+ },
+ {
+  "word": "我很",
+  "start_ms": 121800,
+  "end_ms": 122140,
+  "prob": 0.989
+ },
+ {
+  "word": "闲",
+  "start_ms": 122140,
+  "end_ms": 122620,
+  "prob": 0.961
+ },
+ {
+  "word": "今",
+  "start_ms": 122620,
+  "end_ms": 122900,
+  "prob": 0.806
+ },
+ {
+  "word": "晚",
+  "start_ms": 122900,
+  "end_ms": 123160,
+  "prob": 0.999
+ },
+ {
+  "word": "还",
+  "start_ms": 123160,
+  "end_ms": 123340,
+  "prob": 0.987
+ },
+ {
+  "word": "得",
+  "start_ms": 123340,
+  "end_ms": 123560,
+  "prob": 0.997
+ },
+ {
+  "word": "找",
+  "start_ms": 123560,
+  "end_ms": 123800,
+  "prob": 0.985
+ },
+ {
+  "word": "点",
+  "start_ms": 123800,
+  "end_ms": 124000,
+  "prob": 0.999
+ },
+ {
+  "word": "东",
+  "start_ms": 124000,
+  "end_ms": 124200,
+  "prob": 0.999
+ },
+ {
+  "word": "西",
+  "start_ms": 124200,
+  "end_ms": 124340,
+  "prob": 1.0
+ },
+ {
+  "word": "看",
+  "start_ms": 124340,
+  "end_ms": 124680,
+  "prob": 0.989
+ },
+ {
+  "word": "变",
+  "start_ms": 125260,
+  "end_ms": 125520,
+  "prob": 0.733
+ },
+ {
+  "word": "啊",
+  "start_ms": 125520,
+  "end_ms": 125680,
+  "prob": 0.314
+ },
+ {
+  "word": "变",
+  "start_ms": 125680,
+  "end_ms": 125980,
+  "prob": 0.978
+ },
+ {
+  "word": "变",
+  "start_ms": 126080,
+  "end_ms": 126360,
+  "prob": 0.999
+ },
+ {
+  "word": "到",
+  "start_ms": 126360,
+  "end_ms": 126460,
+  "prob": 0.963
+ },
+ {
+  "word": "我",
+  "start_ms": 126460,
+  "end_ms": 126720,
+  "prob": 0.992
+ },
+ {
+  "word": "拍",
+  "start_ms": 126720,
+  "end_ms": 126980,
+  "prob": 0.451
+ },
+ {
+  "word": "左右",
+  "start_ms": 126980,
+  "end_ms": 127360,
+  "prob": 0.107
+ },
+ {
+  "word": "发",
+  "start_ms": 127360,
+  "end_ms": 127720,
+  "prob": 0.981
+ },
+ {
+  "word": "呆",
+  "start_ms": 127720,
+  "end_ms": 128120,
+  "prob": 0.997
+ },
+ {
+  "word": "明",
+  "start_ms": 128120,
+  "end_ms": 128600,
+  "prob": 0.976
+ },
+ {
+  "word": "知",
+  "start_ms": 128600,
+  "end_ms": 128900,
+  "prob": 0.979
+ },
+ {
+  "word": "下一",
+  "start_ms": 128900,
+  "end_ms": 129320,
+  "prob": 0.985
+ },
+ {
+  "word": "季",
+  "start_ms": 129320,
+  "end_ms": 129700,
+  "prob": 0.697
+ },
+ {
+  "word": "大概",
+  "start_ms": 129700,
+  "end_ms": 130160,
+  "prob": 0.914
+ },
+ {
+  "word": "还",
+  "start_ms": 130160,
+  "end_ms": 130420,
+  "prob": 0.983
+ },
+ {
+  "word": "要",
+  "start_ms": 130420,
+  "end_ms": 130760,
+  "prob": 0.999
+ },
+ {
+  "word": "无",
+  "start_ms": 130760,
+  "end_ms": 130920,
+  "prob": 0.443
+ },
+ {
+  "word": "赖",
+  "start_ms": 130920,
+  "end_ms": 131180,
+  "prob": 0.649
+ },
+ {
+  "word": "我",
+  "start_ms": 131180,
+  "end_ms": 131520,
+  "prob": 0.996
+ },
+ {
+  "word": "最",
+  "start_ms": 131520,
+  "end_ms": 131720,
+  "prob": 0.987
+ },
+ {
+  "word": "想",
+  "start_ms": 131720,
+  "end_ms": 131940,
+  "prob": 0.987
+ },
+ {
+  "word": "说",
+  "start_ms": 131940,
+  "end_ms": 132120,
+  "prob": 0.997
+ },
+ {
+  "word": "再见",
+  "start_ms": 132120,
+  "end_ms": 132900,
+  "prob": 0.965
+ },
+ {
+  "word": "设",
+  "start_ms": 132900,
+  "end_ms": 133420,
+  "prob": 0.6
+ },
+ {
+  "word": "置",
+  "start_ms": 133420,
+  "end_ms": 133480,
+  "prob": 0.994
+ },
+ {
+  "word": "城",
+  "start_ms": 133480,
+  "end_ms": 133620,
+  "prob": 0.883
+ },
+ {
+  "word": "市",
+  "start_ms": 133620,
+  "end_ms": 133800,
+  "prob": 0.999
+ },
+ {
+  "word": "的",
+  "start_ms": 133800,
+  "end_ms": 134100,
+  "prob": 0.915
+ },
+ {
+  "word": "很",
+  "start_ms": 134100,
+  "end_ms": 134260,
+  "prob": 0.976
+ },
+ {
+  "word": "快",
+  "start_ms": 134260,
+  "end_ms": 134520,
+  "prob": 0.999
+ },
+ {
+  "word": "来",
+  "start_ms": 134520,
+  "end_ms": 135060,
+  "prob": 0.747
+ },
+ {
+  "word": "都",
+  "start_ms": 135060,
+  "end_ms": 135300,
+  "prob": 0.981
+ },
+ {
+  "word": "来了",
+  "start_ms": 135300,
+  "end_ms": 135620,
+  "prob": 0.992
+ },
+ {
+  "word": "至",
+  "start_ms": 135620,
+  "end_ms": 136020,
+  "prob": 0.88
+ },
+ {
+  "word": "少",
+  "start_ms": 136020,
+  "end_ms": 136220,
+  "prob": 1.0
+ },
+ {
+  "word": "把",
+  "start_ms": 136220,
+  "end_ms": 136340,
+  "prob": 0.992
+ },
+ {
+  "word": "这",
+  "start_ms": 136340,
+  "end_ms": 136740,
+  "prob": 0.974
+ },
+ {
+  "word": "段",
+  "start_ms": 136740,
+  "end_ms": 136980,
+  "prob": 0.999
+ },
+ {
+  "word": "时间",
+  "start_ms": 136980,
+  "end_ms": 137340,
+  "prob": 0.997
+ },
+ {
+  "word": "消",
+  "start_ms": 137340,
+  "end_ms": 137640,
+  "prob": 0.98
+ },
+ {
+  "word": "磨",
+  "start_ms": 137640,
+  "end_ms": 137840,
+  "prob": 0.993
+ },
+ {
+  "word": "完",
+  "start_ms": 137840,
+  "end_ms": 138020,
+  "prob": 0.992
+ },
+ {
+  "word": "才",
+  "start_ms": 138020,
+  "end_ms": 138220,
+  "prob": 0.481
+ },
+ {
+  "word": "拜拜",
+  "start_ms": 138220,
+  "end_ms": 138740,
+  "prob": 0.787
+ },
+ {
+  "word": "我",
+  "start_ms": 140500,
+  "end_ms": 140760,
+  "prob": 0.806
+ },
+ {
+  "word": "我",
+  "start_ms": 140760,
+  "end_ms": 141240,
+  "prob": 0.568
+ },
+ {
+  "word": "我",
+  "start_ms": 141240,
+  "end_ms": 141580,
+  "prob": 0.678
+ },
+ {
+  "word": "不是",
+  "start_ms": 141580,
+  "end_ms": 141920,
+  "prob": 0.965
+ },
+ {
+  "word": "没",
+  "start_ms": 141920,
+  "end_ms": 142220,
+  "prob": 0.661
+ },
+ {
+  "word": "远",
+  "start_ms": 142220,
+  "end_ms": 142700,
+  "prob": 0.588
+ },
+ {
+  "word": "走",
+  "start_ms": 142700,
+  "end_ms": 143040,
+  "prob": 0.584
+ },
+ {
+  "word": "我",
+  "start_ms": 143040,
+  "end_ms": 143320,
+  "prob": 0.708
+ },
+ {
+  "word": "只是",
+  "start_ms": 143320,
+  "end_ms": 143560,
+  "prob": 0.972
+ },
+ {
+  "word": "时间",
+  "start_ms": 143560,
+  "end_ms": 144000,
+  "prob": 0.584
+ },
+ {
+  "word": "太",
+  "start_ms": 144000,
+  "end_ms": 144300,
+  "prob": 0.999
+ },
+ {
+  "word": "多",
+  "start_ms": 144300,
+  "end_ms": 144580,
+  "prob": 0.999
+ },
+ {
+  "word": "你",
+  "start_ms": 144580,
+  "end_ms": 144940,
+  "prob": 0.947
+ },
+ {
+  "word": "把",
+  "start_ms": 144940,
+  "end_ms": 144980,
+  "prob": 0.991
+ },
+ {
+  "word": "剧",
+  "start_ms": 144980,
+  "end_ms": 145200,
+  "prob": 0.995
+ },
+ {
+  "word": "情",
+  "start_ms": 145200,
+  "end_ms": 145400,
+  "prob": 1.0
+ },
+ {
+  "word": "绕",
+  "start_ms": 145400,
+  "end_ms": 145640,
+  "prob": 0.957
+ },
+ {
+  "word": "成",
+  "start_ms": 145640,
+  "end_ms": 145760,
+  "prob": 0.998
+ },
+ {
+  "word": "漫",
+  "start_ms": 145760,
+  "end_ms": 146060,
+  "prob": 0.925
+ },
+ {
+  "word": "画",
+  "start_ms": 146060,
+  "end_ms": 146180,
+  "prob": 0.996
+ },
+ {
+  "word": "我就",
+  "start_ms": 146180,
+  "end_ms": 146520,
+  "prob": 0.963
+ },
+ {
+  "word": "变",
+  "start_ms": 146520,
+  "end_ms": 146900,
+  "prob": 0.678
+ },
+ {
+  "word": "迟",
+  "start_ms": 146900,
+  "end_ms": 147040,
+  "prob": 0.673
+ },
+ {
+  "word": "变",
+  "start_ms": 147040,
+  "end_ms": 147420,
+  "prob": 0.977
+ },
+ {
+  "word": "捉",
+  "start_ms": 147420,
+  "end_ms": 147740,
+  "prob": 0.799
+ },
+ {
+  "word": "摸",
+  "start_ms": 147740,
+  "end_ms": 147940,
+  "prob": 0.993
+ },
+ {
+  "word": "这",
+  "start_ms": 147940,
+  "end_ms": 148300,
+  "prob": 0.938
+ },
+ {
+  "word": "人",
+  "start_ms": 148300,
+  "end_ms": 148480,
+  "prob": 0.985
+ },
+ {
+  "word": "怎么",
+  "start_ms": 148480,
+  "end_ms": 148740,
+  "prob": 0.992
+ },
+ {
+  "word": "不",
+  "start_ms": 148740,
+  "end_ms": 148920,
+  "prob": 0.997
+ },
+ {
+  "word": "报",
+  "start_ms": 148920,
+  "end_ms": 149200,
+  "prob": 0.709
+ },
+ {
+  "word": "警",
+  "start_ms": 149200,
+  "end_ms": 149600,
+  "prob": 0.981
+ },
+ {
+  "word": "那",
+  "start_ms": 149600,
+  "end_ms": 150040,
+  "prob": 0.529
+ },
+ {
+  "word": "人",
+  "start_ms": 150040,
+  "end_ms": 150160,
+  "prob": 0.989
+ },
+ {
+  "word": "为",
+  "start_ms": 150160,
+  "end_ms": 150340,
+  "prob": 0.996
+ },
+ {
+  "word": "何",
+  "start_ms": 150340,
+  "end_ms": 150580,
+  "prob": 1.0
+ },
+ {
+  "word": "不",
+  "start_ms": 150580,
+  "end_ms": 150780,
+  "prob": 0.999
+ },
+ {
+  "word": "说",
+  "start_ms": 150780,
+  "end_ms": 151280,
+  "prob": 0.999
+ },
+ {
+  "word": "答",
+  "start_ms": 151280,
+  "end_ms": 151640,
+  "prob": 0.986
+ },
+ {
+  "word": "案",
+  "start_ms": 151640,
+  "end_ms": 151900,
+  "prob": 1.0
+ },
+ {
+  "word": "也",
+  "start_ms": 151900,
+  "end_ms": 152060,
+  "prob": 0.997
+ },
+ {
+  "word": "许",
+  "start_ms": 152060,
+  "end_ms": 152540,
+  "prob": 0.821
+ },
+ {
+  "word": "在",
+  "start_ms": 152540,
+  "end_ms": 152720,
+  "prob": 0.866
+ },
+ {
+  "word": "下",
+  "start_ms": 152720,
+  "end_ms": 152900,
+  "prob": 0.979
+ },
+ {
+  "word": "集",
+  "start_ms": 152900,
+  "end_ms": 153200,
+  "prob": 0.905
+ },
+ {
+  "word": "我知道",
+  "start_ms": 153820,
+  "end_ms": 154340,
+  "prob": 0.654
+ },
+ {
+  "word": "我有",
+  "start_ms": 154340,
+  "end_ms": 154860,
+  "prob": 0.933
+ },
+ {
+  "word": "伤",
+  "start_ms": 154860,
+  "end_ms": 155240,
+  "prob": 0.978
+ },
+ {
+  "word": "口",
+  "start_ms": 155240,
+  "end_ms": 155440,
+  "prob": 0.938
+ },
+ {
+  "word": "了",
+  "start_ms": 155440,
+  "end_ms": 155660,
+  "prob": 0.967
+ },
+ {
+  "word": "嗯",
+  "start_ms": 155660,
+  "end_ms": 156020,
+  "prob": 0.036
+ },
+ {
+  "word": "嗯",
+  "start_ms": 156020,
+  "end_ms": 156540,
+  "prob": 0.858
+ },
+ {
+  "word": "嗯",
+  "start_ms": 156540,
+  "end_ms": 156900,
+  "prob": 0.976
+ },
+ {
+  "word": "变",
+  "start_ms": 156900,
+  "end_ms": 157420,
+  "prob": 0.943
+ },
+ {
+  "word": "了",
+  "start_ms": 157420,
+  "end_ms": 157540,
+  "prob": 0.708
+ },
+ {
+  "word": "变",
+  "start_ms": 157540,
+  "end_ms": 157900,
+  "prob": 0.986
+ },
+ {
+  "word": "变",
+  "start_ms": 157960,
+  "end_ms": 158240,
+  "prob": 1.0
+ },
+ {
+  "word": "到",
+  "start_ms": 158240,
+  "end_ms": 158320,
+  "prob": 0.881
+ },
+ {
+  "word": "我",
+  "start_ms": 158320,
+  "end_ms": 158580,
+  "prob": 0.994
+ },
+ {
+  "word": "情",
+  "start_ms": 158580,
+  "end_ms": 158840,
+  "prob": 0.08
+ },
+ {
+  "word": "绪",
+  "start_ms": 158840,
+  "end_ms": 159240,
+  "prob": 0.97
+ },
+ {
+  "word": "有",
+  "start_ms": 159240,
+  "end_ms": 159400,
+  "prob": 0.89
+ },
+ {
+  "word": "点",
+  "start_ms": 159400,
+  "end_ms": 159620,
+  "prob": 0.999
+ },
+ {
+  "word": "开",
+  "start_ms": 159620,
+  "end_ms": 159900,
+  "prob": 0.984
+ },
+ {
+  "word": "变",
+  "start_ms": 159900,
+  "end_ms": 160540,
+  "prob": 0.954
+ },
+ {
+  "word": "了",
+  "start_ms": 160540,
+  "end_ms": 160880,
+  "prob": 0.812
+ },
+ {
+  "word": "怀",
+  "start_ms": 160880,
+  "end_ms": 161160,
+  "prob": 0.927
+ },
+ {
+  "word": "疑",
+  "start_ms": 161160,
+  "end_ms": 161420,
+  "prob": 0.999
+ },
+ {
+  "word": "你",
+  "start_ms": 161420,
+  "end_ms": 161560,
+  "prob": 0.985
+ },
+ {
+  "word": "也",
+  "start_ms": 161560,
+  "end_ms": 161920,
+  "prob": 0.638
+ },
+ {
+  "word": "怀",
+  "start_ms": 161920,
+  "end_ms": 162240,
+  "prob": 0.997
+ },
+ {
+  "word": "疑",
+  "start_ms": 162240,
+  "end_ms": 162560,
+  "prob": 0.997
+ },
+ {
+  "word": "我",
+  "start_ms": 162560,
+  "end_ms": 162740,
+  "prob": 0.988
+ },
+ {
+  "word": "脑",
+  "start_ms": 162740,
+  "end_ms": 163040,
+  "prob": 0.928
+ },
+ {
+  "word": "袋",
+  "start_ms": 163040,
+  "end_ms": 163240,
+  "prob": 1.0
+ },
+ {
+  "word": "又",
+  "start_ms": 163240,
+  "end_ms": 163440,
+  "prob": 0.573
+ },
+ {
+  "word": "矮",
+  "start_ms": 163440,
+  "end_ms": 163660,
+  "prob": 0.803
+ },
+ {
+  "word": "又",
+  "start_ms": 163660,
+  "end_ms": 163860,
+  "prob": 0.986
+ },
+ {
+  "word": "很",
+  "start_ms": 163860,
+  "end_ms": 164060,
+  "prob": 0.816
+ },
+ {
+  "word": "气",
+  "start_ms": 164060,
+  "end_ms": 164260,
+  "prob": 0.534
+ },
+ {
+  "word": "的",
+  "start_ms": 164260,
+  "end_ms": 164520,
+  "prob": 0.765
+ },
+ {
+  "word": "把",
+  "start_ms": 164520,
+  "end_ms": 164640,
+  "prob": 0.518
+ },
+ {
+  "word": "遥",
+  "start_ms": 164640,
+  "end_ms": 164920,
+  "prob": 0.648
+ },
+ {
+  "word": "控",
+  "start_ms": 164920,
+  "end_ms": 165080,
+  "prob": 0.948
+ },
+ {
+  "word": "器",
+  "start_ms": 165080,
+  "end_ms": 165320,
+  "prob": 1.0
+ },
+ {
+  "word": "甩",
+  "start_ms": 165320,
+  "end_ms": 165580,
+  "prob": 0.774
+ },
+ {
+  "word": "没",
+  "start_ms": 165720,
+  "end_ms": 165880,
+  "prob": 0.928
+ },
+ {
+  "word": "舍",
+  "start_ms": 165880,
+  "end_ms": 166200,
+  "prob": 0.998
+ },
+ {
+  "word": "得",
+  "start_ms": 166200,
+  "end_ms": 166380,
+  "prob": 0.984
+ },
+ {
+  "word": "甩",
+  "start_ms": 166380,
+  "end_ms": 166620,
+  "prob": 0.93
+ },
+ {
+  "word": "因为",
+  "start_ms": 166620,
+  "end_ms": 167100,
+  "prob": 0.996
+ },
+ {
+  "word": "我很",
+  "start_ms": 167100,
+  "end_ms": 167440,
+  "prob": 0.974
+ },
+ {
+  "word": "鲜",
+  "start_ms": 167440,
+  "end_ms": 167860,
+  "prob": 0.957
+ },
+ {
+  "word": "明",
+  "start_ms": 167860,
+  "end_ms": 168200,
+  "prob": 0.992
+ },
+ {
+  "word": "我",
+  "start_ms": 168200,
+  "end_ms": 168420,
+  "prob": 0.011
+ },
+ {
+  "word": "还",
+  "start_ms": 168420,
+  "end_ms": 168580,
+  "prob": 0.992
+ },
+ {
+  "word": "得",
+  "start_ms": 168580,
+  "end_ms": 168860,
+  "prob": 0.959
+ },
+ {
+  "word": "找",
+  "start_ms": 168860,
+  "end_ms": 169100,
+  "prob": 0.984
+ },
+ {
+  "word": "点",
+  "start_ms": 169100,
+  "end_ms": 169300,
+  "prob": 0.998
+ },
+ {
+  "word": "东",
+  "start_ms": 169300,
+  "end_ms": 169560,
+  "prob": 0.998
+ },
+ {
+  "word": "西",
+  "start_ms": 169560,
+  "end_ms": 169640,
+  "prob": 1.0
+ },
+ {
+  "word": "看",
+  "start_ms": 169640,
+  "end_ms": 169960,
+  "prob": 0.946
+ },
+ {
+  "word": "变",
+  "start_ms": 170560,
+  "end_ms": 170840,
+  "prob": 0.931
+ },
+ {
+  "word": "了",
+  "start_ms": 170840,
+  "end_ms": 171000,
+  "prob": 0.999
+ },
+ {
+  "word": "变",
+  "start_ms": 171000,
+  "end_ms": 171320,
+  "prob": 0.998
+ },
+ {
+  "word": "变",
+  "start_ms": 171320,
+  "end_ms": 171640,
+  "prob": 1.0
+ },
+ {
+  "word": "到",
+  "start_ms": 171640,
+  "end_ms": 171800,
+  "prob": 0.994
+ },
+ {
+  "word": "我",
+  "start_ms": 171800,
+  "end_ms": 172020,
+  "prob": 0.998
+ },
+ {
+  "word": "拍",
+  "start_ms": 172020,
+  "end_ms": 172260,
+  "prob": 0.682
+ },
+ {
+  "word": "左右",
+  "start_ms": 172260,
+  "end_ms": 172740,
+  "prob": 0.75
+ },
+ {
+  "word": "发",
+  "start_ms": 172740,
+  "end_ms": 173060,
+  "prob": 0.362
+ },
+ {
+  "word": "呆",
+  "start_ms": 173060,
+  "end_ms": 173420,
+  "prob": 0.998
+ },
+ {
+  "word": "你",
+  "start_ms": 173420,
+  "end_ms": 173920,
+  "prob": 0.888
+ },
+ {
+  "word": "继",
+  "start_ms": 173920,
+  "end_ms": 174200,
+  "prob": 0.993
+ },
+ {
+  "word": "续",
+  "start_ms": 174200,
+  "end_ms": 174360,
+  "prob": 1.0
+ },
+ {
+  "word": "胡",
+  "start_ms": 174360,
+  "end_ms": 174480,
+  "prob": 0.444
+ },
+ {
+  "word": "来",
+  "start_ms": 174480,
+  "end_ms": 174760,
+  "prob": 0.996
+ },
+ {
+  "word": "我",
+  "start_ms": 174760,
+  "end_ms": 175140,
+  "prob": 0.835
+ },
+ {
+  "word": "继",
+  "start_ms": 175140,
+  "end_ms": 175460,
+  "prob": 0.998
+ },
+ {
+  "word": "续",
+  "start_ms": 175460,
+  "end_ms": 175620,
+  "prob": 1.0
+ },
+ {
+  "word": "吐",
+  "start_ms": 175620,
+  "end_ms": 175880,
+  "prob": 0.998
+ },
+ {
+  "word": "槽",
+  "start_ms": 175880,
+  "end_ms": 176240,
+  "prob": 0.992
+ },
+ {
+  "word": "来",
+  "start_ms": 176240,
+  "end_ms": 176520,
+  "prob": 0.946
+ },
+ {
+  "word": "最",
+  "start_ms": 176520,
+  "end_ms": 176820,
+  "prob": 0.93
+ },
+ {
+  "word": "想",
+  "start_ms": 176820,
+  "end_ms": 176980,
+  "prob": 0.94
+ },
+ {
+  "word": "说",
+  "start_ms": 176980,
+  "end_ms": 177240,
+  "prob": 0.999
+ },
+ {
+  "word": "来",
+  "start_ms": 177240,
+  "end_ms": 177460,
+  "prob": 0.628
+ },
+ {
+  "word": "下一",
+  "start_ms": 177940,
+  "end_ms": 178260,
+  "prob": 0.441
+ },
+ {
+  "word": "秒",
+  "start_ms": 178260,
+  "end_ms": 178920,
+  "prob": 0.995
+ },
+ {
+  "word": "又",
+  "start_ms": 178920,
+  "end_ms": 179120,
+  "prob": 0.986
+ },
+ {
+  "word": "回",
+  "start_ms": 179120,
+  "end_ms": 179340,
+  "prob": 0.786
+ },
+ {
+  "word": "来",
+  "start_ms": 179340,
+  "end_ms": 179920,
+  "prob": 0.999
+ },
+ {
+  "word": "编",
+  "start_ms": 179920,
+  "end_ms": 180260,
+  "prob": 0.978
+ },
+ {
+  "word": "剧",
+  "start_ms": 180260,
+  "end_ms": 180440,
+  "prob": 0.963
+ },
+ {
+  "word": "你",
+  "start_ms": 180440,
+  "end_ms": 180640,
+  "prob": 0.95
+ },
+ {
+  "word": "慢慢",
+  "start_ms": 180640,
+  "end_ms": 180980,
+  "prob": 0.996
+ },
+ {
+  "word": "编",
+  "start_ms": 180980,
+  "end_ms": 181400,
+  "prob": 0.984
+ },
+ {
+  "word": "我有",
+  "start_ms": 181400,
+  "end_ms": 181900,
+  "prob": 0.985
+ },
+ {
+  "word": "的是",
+  "start_ms": 181900,
+  "end_ms": 182320,
+  "prob": 0.963
+ },
+ {
+  "word": "时间",
+  "start_ms": 182320,
+  "end_ms": 183020,
+  "prob": 0.966
+ },
+ {
+  "word": "陪",
+  "start_ms": 183020,
+  "end_ms": 183400,
+  "prob": 0.989
+ },
+ {
+  "word": "你",
+  "start_ms": 183400,
+  "end_ms": 183540,
+  "prob": 0.998
+ },
+ {
+  "word": "下",
+  "start_ms": 183540,
+  "end_ms": 183720,
+  "prob": 0.828
+ },
+ {
+  "word": "班",
+  "start_ms": 183720,
+  "end_ms": 184160,
+  "prob": 0.295
+ },
+ {
+  "word": "最",
+  "start_ms": 184820,
+  "end_ms": 185140,
+  "prob": 0.956
+ },
+ {
+  "word": "后",
+  "start_ms": 185140,
+  "end_ms": 185440,
+  "prob": 0.956
+ },
+ {
+  "word": "一",
+  "start_ms": 185440,
+  "end_ms": 185620,
+  "prob": 0.995
+ },
+ {
+  "word": "集",
+  "start_ms": 185620,
+  "end_ms": 185900,
+  "prob": 0.81
+ },
+ {
+  "word": "我",
+  "start_ms": 186540,
+  "end_ms": 186860,
+  "prob": 0.692
+ },
+ {
+  "word": "明",
+  "start_ms": 186860,
+  "end_ms": 187080,
+  "prob": 0.997
+ },
+ {
+  "word": "天",
+  "start_ms": 187080,
+  "end_ms": 187360,
+  "prob": 1.0
+ },
+ {
+  "word": "再",
+  "start_ms": 187360,
+  "end_ms": 187540,
+  "prob": 0.986
+ },
+ {
+  "word": "看",
+  "start_ms": 187540,
+  "end_ms": 187960,
+  "prob": 0.993
+ },
+ {
+  "word": "先",
+  "start_ms": 187960,
+  "end_ms": 188540,
+  "prob": 0.984
+ },
+ {
+  "word": "把",
+  "start_ms": 188540,
+  "end_ms": 188760,
+  "prob": 0.994
+ },
+ {
+  "word": "下一",
+  "start_ms": 188760,
+  "end_ms": 189080,
+  "prob": 0.991
+ },
+ {
+  "word": "步",
+  "start_ms": 189080,
+  "end_ms": 189400,
+  "prob": 0.846
+ },
+ {
+  "word": "也",
+  "start_ms": 189400,
+  "end_ms": 189780,
+  "prob": 0.942
+ },
+ {
+  "word": "加入",
+  "start_ms": 189780,
+  "end_ms": 190120,
+  "prob": 0.4
+ },
+ {
+  "word": "片",
+  "start_ms": 190120,
+  "end_ms": 190440,
+  "prob": 0.95
+ },
+ {
+  "word": "段",
+  "start_ms": 190440,
+  "end_ms": 190920,
+  "prob": 0.878
+ }
+]
